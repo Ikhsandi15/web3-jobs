@@ -1,5 +1,5 @@
 {
-  "lastScannedAt": "2026-12-14T16:56:05.508Z",
+  "lastScannedAt": "2026-12-14T16:59:35.509Z",
   "stats": {
     "totalFetched": 1667,
     "nonTechCandidates": 13,
@@ -13,287 +13,287 @@
       "name": "Greenhouse:OKX",
       "ok": true,
       "fetched": 408,
-      "ms": 864,
+      "ms": 653,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
       "fetched": 167,
-      "ms": 846,
+      "ms": 543,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
       "fetched": 245,
-      "ms": 1287,
+      "ms": 602,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
       "fetched": 98,
-      "ms": 449,
+      "ms": 295,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
       "fetched": 50,
-      "ms": 527,
+      "ms": 213,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
       "fetched": 41,
-      "ms": 315,
+      "ms": 180,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
       "fetched": 10,
-      "ms": 163,
+      "ms": 70,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 118,
+      "ms": 70,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 118,
+      "ms": 70,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
       "ok": true,
       "fetched": 2,
-      "ms": 52,
+      "ms": 36,
       "error": null
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
       "fetched": 26,
-      "ms": 201,
+      "ms": 118,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
       "fetched": 9,
-      "ms": 115,
+      "ms": 78,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
       "fetched": 3,
-      "ms": 50,
+      "ms": 31,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
       "fetched": 28,
-      "ms": 119,
+      "ms": 70,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
       "fetched": 19,
-      "ms": 123,
+      "ms": 57,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
       "fetched": 15,
-      "ms": 74,
+      "ms": 46,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 67,
+      "ms": 25,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 58,
+      "ms": 18,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
       "fetched": 10,
-      "ms": 44,
+      "ms": 31,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 99,
+      "ms": 27,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 26,
+      "ms": 18,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 126,
+      "ms": 19,
       "error": null
     },
     {
       "name": "Ashby:Paradigm",
       "ok": true,
       "fetched": 4,
-      "ms": 27,
+      "ms": 18,
       "error": null
     },
     {
       "name": "Ashby:Kalshi",
       "ok": true,
       "fetched": 44,
-      "ms": 68,
+      "ms": 52,
       "error": null
     },
     {
       "name": "Ashby:Sardine",
       "ok": true,
       "fetched": 33,
-      "ms": 33,
+      "ms": 22,
       "error": null
     },
     {
       "name": "Ashby:Paxos",
       "ok": true,
       "fetched": 24,
-      "ms": 36,
+      "ms": 32,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 24,
+      "ms": 20,
       "error": null
     },
     {
       "name": "Ashby:Circle",
       "ok": true,
       "fetched": 4,
-      "ms": 55,
+      "ms": 38,
       "error": null
     },
     {
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 58,
+      "ms": 32,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 67,
+      "ms": 48,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 271,
+      "ms": 360,
       "error": null
     },
     {
       "name": "Lever:CertiK",
       "ok": true,
       "fetched": 28,
-      "ms": 314,
+      "ms": 486,
       "error": null
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 8,
-      "ms": 511,
+      "ms": 460,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 352,
+      "ms": 404,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
       "fetched": 22,
-      "ms": 392,
+      "ms": 493,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
       "ok": true,
       "fetched": 8,
-      "ms": 65,
+      "ms": 327,
       "error": null
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
       "fetched": 3,
-      "ms": 67,
+      "ms": 87,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 734,
+      "ms": 319,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
       "fetched": 47,
-      "ms": 503,
+      "ms": 151,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
       "fetched": 100,
-      "ms": 704,
+      "ms": 462,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 441,
+      "ms": 200,
       "error": null
     }
   ],
@@ -373,7 +373,7 @@
       "department": "other, crypto, finance, remote, remote work, analyst, web3, bitcoin",
       "employmentType": "Full-Time",
       "salary": "$50,000–$70,000/yr",
-      "description": "Apply URL* https://hillside-assets.com/work/remoteok HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment. We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided. Your Responsibilities Assist in day-to-day market operations with mentor supervision. Observe and support trading processes on digital asset markets. Monitor price movements, liquidity, and market signals. Collect and organize internal data related to market activity. Review market news, indicators, and price charts. Work with analytical platforms and internal tools. Participate in team discussions and gradually develop market intuition. What We Offer Opportunity to join an early-stage international company. Fully remote work â no location restrictions. Flexible workload. Structured onboarding and practical learning from scratch. Access to real market data and professional tools. Step-by-step development with increasing responsibility over time. Continuous support from experienced market specialists. Ideal Candidate Has a strong interest in markets, digital assets, and financial analytics. Is eager to learn and develop practical skills in a real market environment. Comfortable working with numbers, data, and basic analytical tools. Able to follow structured processes and mentor guidance. Shows attention to detail and responsibility when working with information. Can manage time independently in a remote work format. Prior experience in trading is a plus, but not required. Please mention the word **WILLING** and tag RNTIuMTY1LjEwMS4yMDY= when applying to show you read the job post completely (#RNTIuMTY1LjEwMS4yMDY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "Apply URL* https://hillside-assets.com/work/remoteok HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment. We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided. Your Responsibilities Assist in day-to-day market operations with mentor supervision. Observe and support trading processes on digital asset markets. Monitor price movements, liquidity, and market signals. Collect and organize internal data related to market activity. Review market news, indicators, and price charts. Work with analytical platforms and internal tools. Participate in team discussions and gradually develop market intuition. What We Offer Opportunity to join an early-stage international company. Fully remote work â no location restrictions. Flexible workload. Structured onboarding and practical learning from scratch. Access to real market data and professional tools. Step-by-step development with increasing responsibility over time. Continuous support from experienced market specialists. Ideal Candidate Has a strong interest in markets, digital assets, and financial analytics. Is eager to learn and develop practical skills in a real market environment. Comfortable working with numbers, data, and basic analytical tools. Able to follow structured processes and mentor guidance. Shows attention to detail and responsibility when working with information. Can manage time independently in a remote work format. Prior experience in trading is a plus, but not required. Please mention the word **WILLING** and tag RMjAuMTQuMjE0LjM0 when applying to show you read the job post completely (#RMjAuMTQuMjE0LjM0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "applyUrl": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
       "postedAt": "2026-12-08T15:23:45+00:00",
       "source": "RemoteOK",
