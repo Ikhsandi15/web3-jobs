@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'data/profile.json'
+      - 'data/jobs.json'
       - 'public/**'
       - 'src/cv-generator.js'
       - 'src/build-static.js'

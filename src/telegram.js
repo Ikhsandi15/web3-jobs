@@ -70,8 +70,8 @@ export function buildTelegramMessages(newJobs, stats, options = {}) {
     const lines = [];
 
     if (page === 1) {
-      lines.push(`<b>Web3 Non-Tech Jobs Baru (≥${threshold}%) — ${escHtml(dateStr)}</b>`);
-      lines.push(`Ditemukan <b>${newJobs.length}</b> lowongan baru siap lamar dari ${stats.totalFetched || 0} listing (${stats.sourcesOk || 0}/${stats.sourcesTotal || 0} boards).\n`);
+      lines.push(`<b>Web3 Non-Tech Filter Match (≥${threshold}%) — ${escHtml(dateStr)}</b>`);
+      lines.push(`<b>${newJobs.length}</b> kandidat baru lolos filter ketat Indonesia/Global Remote dari ${stats.totalFetched || 0} listing (${stats.sourcesOk || 0}/${stats.sourcesTotal || 0} boards). <i>Tetap cek JD asli 1 menit sebelum apply.</i>\n`);
     } else {
       lines.push(`<b>Lanjutan Web3 Jobs (${page}/${totalPages})</b>\n`);
     }
@@ -80,10 +80,11 @@ export function buildTelegramMessages(newJobs, stats, options = {}) {
       const angle = ANGLE_META[j.scoring?.recommendedCvAngle] || ANGLE_META.admin_ops;
       const cvUrl = `${dashboardUrl}/cv/${angle.file}`;
       const sal = j.salary ? ` · ${escHtml(j.salary)}` : '';
+      const techNote = j.scoring?.techLevel === 'semi_tech' ? ' · [Semi-Tech SQL/API]' : '';
       lines.push(
-        `<b>[${j.scoring.score}%] ${escHtml(j.title)}</b>\n` +
-        `${escHtml(j.company)} · ${escHtml(j.location)}${sal}\n` +
-        `CV: <i>${escHtml(angle.label)}</i> · <a href="${j.applyUrl}">Apply</a> | <a href="${cvUrl}">Buka CV</a>\n`
+        `<b>[Match ${j.scoring.score}%] ${escHtml(j.title)}</b>\n` +
+        `${escHtml(j.company)} · ${escHtml(j.location)}${sal}${techNote}\n` +
+        `CV: <i>${escHtml(angle.label)}</i> · <a href="${j.applyUrl}">Cek &amp; Apply</a> | <a href="${cvUrl}">CV</a>\n`
       );
     }
 

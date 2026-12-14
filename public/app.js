@@ -181,11 +181,15 @@ function renderJobsList() {
       ? `<span class="tag tabular">${esc(j.salary)}</span>`
       : `<span class="tag">${esc(j.employmentType || 'Monthly')}</span>`;
 
+    const techTag = j.scoring?.techLevel === 'semi_tech'
+      ? `<span class="tag tag-status-saved">SEMI-TECH (SQL/API)</span>`
+      : `<span class="tag">PURE NON-TECH</span>`;
+
     return `
       <article class="job-row" data-job-id="${esc(j.id)}" tabindex="0" role="button">
         <div class="score-badge ${tierCls}">
           <span class="score-num tabular">${score}%</span>
-          <span class="score-sub">${tierCls === 'high' ? 'TARGET' : tierCls === 'stretch' ? 'STRETCH' : 'LOW'}</span>
+          <span class="score-sub">${tierCls === 'high' ? 'MATCH' : j.scoring?.tier === 'verify' ? 'VERIFY' : tierCls === 'stretch' ? 'STRETCH' : 'LOW'}</span>
         </div>
 
         <div class="job-main">
@@ -197,6 +201,7 @@ function renderJobsList() {
           <div class="job-meta-line">
             <span>${esc(j.location)}</span>
             <span>&middot;</span>
+            ${techTag}
             <span class="tag tag-angle">CV: ${esc(ANGLE_LABELS[angle] || angle)}</span>
             ${salaryTag}
             <span class="tag">${esc(j.source)}</span>

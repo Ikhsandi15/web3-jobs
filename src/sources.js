@@ -232,8 +232,8 @@ async function fetchCryptocurrencyJobsRss() {
       if (plain.length > fullDesc.length) {
         fullDesc = plain.slice(0, 6000);
       }
-      // Check explicit non-remote location clues from HTML
-      const basedMatch = plain.match(/can be based in ([^.\n]{3,80})/i) || plain.match(/based in ([^.\n]{3,60})/i);
+      // Check explicit global remote wording FIRST so "we have people based in NY..." doesn't overwrite true global remote
+      const basedMatch = plain.match(/can be based in ([^.\n]{3,80})/i) || plain.match(/(?:role|position)\s+(?:is|will be)\s+based in ([^.\n]{3,60})/i);
       if (basedMatch && !/remote|anywhere|global/i.test(basedMatch[1])) {
         location = basedMatch[1].trim();
       } else if (/hire from any geographical location|work remotely from anywhere|100% remote with no geographical restrictions/i.test(plain)) {
