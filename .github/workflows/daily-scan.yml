@@ -1,0 +1,84 @@
+name: Daily Web3 Non-Tech Job Scan & Deploy
+
+on:
+  # Triggered precisely on schedule by cron-job.org via HTTP POST /dispatches
+  repository_dispatch:
+    types: [run-scan]
+
+  # Built-in backup schedule: every day at 08:00 WIB (01:00 UTC)
+  schedule:
+    - cron: '0 1 * * *'
+
+  # Manual trigger from GitHub Actions tab
+  workflow_dispatch:
+    inputs:
+      notify_empty:
+        description: 'Send Telegram summary even if 0 new jobs found'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: web3-jobs-daily-scan
+  cancel-in-progress: false
+
+jobs:
+  scan-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Run live Web3 non-tech job scan (41 boards)
+        run: npm run scan
+
+      - name: Regenerate tailored Web3 CVs
+        run: npm run cv
+
+      - name: Send new >=75% jobs to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: https://ikhsandi15.github.io/web3-jobs/
+          TELEGRAM_NOTIFY_EMPTY: ${{ github.event.inputs.notify_empty || 'false' }}
+        run: npm run notify
+
+      - name: Commit updated jobs, sent tracker, and CSV snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.json data/sent_jobs.json output/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(scan): update daily Web3 non-tech jobs snapshot"
+            git push
+          fi
+
+      - name: Build static dashboard & CV portal for GitHub Pages
+        run: npm run build:pages
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy-pages:
+    needs: scan-and-notify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

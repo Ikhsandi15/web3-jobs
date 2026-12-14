@@ -1,0 +1,142 @@
+{
+  "fullName": "IKHSANDI SAKTIAWAN",
+  "headline": "Web3 Operations, Administrative & User Support Specialist",
+  "location": "Banyumas, Central Java, Indonesia (UTC+7 / Remote Global)",
+  "phone": "+62 859-1068-88602",
+  "email": "ikhsandisaktiawan49@gmail.com",
+  "linkedin": "linkedin.com/in/ikhsandi-saktiawan-8067362a4",
+  "github": "github.com/Ikhsandi15",
+  "telegram": "@your_telegram_handle",
+  "discord": "your_discord_handle",
+  "availability": "Full-Time / Part-Time Monthly Retainer (Immediate, Async & Overlap Friendly)",
+  "englishLevel": "written_async",
+  "minScoreThreshold": 75,
+  "targetRoles": [
+    "Admin",
+    "Operations",
+    "Virtual Assistant",
+    "Operations Coordinator",
+    "Back Office",
+    "Customer Support",
+    "User Support",
+    "Community Operations",
+    "Data Entry",
+    "Trust & Safety"
+  ],
+  "coreSkills": [
+    "Google Sheets & Excel (Data Reconciliation, Reporting, Formulas)",
+    "SaaS & Billing Operations (Top-ups, Subscriptions, Ledger Checks)",
+    "Customer Support & Issue Triage (Troubleshooting, Onboarding, Escalation)",
+    "Documentation & SOP Writing (Notion, Step-by-Step User Guides, Checklists)",
+    "Remote Async Tools (Slack, Discord, Telegram, Jira, Trello, Google Workspace)",
+    "Web3 & Crypto Ecosystem Literacy (Wallets, Block Explorers, Community Ops)",
+    "AI-Assisted Productivity (Fast Written English, Data Cleanup, Research)"
+  ],
+  "experience": [
+    {
+      "role": "Operations, Billing & Platform Support Specialist (SaaS Ecosystem)",
+      "originalTitle": "Junior Backend Developer (SaaS Platform, Operations & Troubleshooting)",
+      "company": "Komerce",
+      "location": "Purbalingga, Indonesia (Hybrid / Remote Collaboration)",
+      "period": "Aug 2025 – Present",
+      "highlights": {
+        "admin_ops": [
+          "Supported day-to-day operations across 10+ live SaaS e-commerce modules, maintaining high accuracy across merchant subscription billing, user balance top-ups, and invoice tracking.",
+          "Investigated and resolved operational discrepancies including order cancellations, cashback reconciliation, shipping tariff mismatches, and ZIP code validation errors before affecting end-users.",
+          "Maintained structured operational documentation, internal troubleshooting logs, and verification checklists used by cross-functional operations and product teams.",
+          "Used structured data workflows and AI-assisted tools to speed up issue tracking, report verification, and routine administrative tasks with zero recurring reconciliation errors."
+        ],
+        "support_onboarding": [
+          "Handled end-to-end troubleshooting for user-facing SaaS issues across subscription billing, balance top-ups, payment confirmations, and logistics workflows.",
+          "Bridged communication between non-technical users/operations staff and engineering teams by documenting reproducible issue reports and verifying resolutions prior to release.",
+          "Authored clear, step-by-step operational guides and standardized documentation so non-technical teammates could resolve recurring inquiries faster.",
+          "Audited account workflows, billing status updates, and order records across 10+ production services to maintain smooth merchant onboarding and high data integrity."
+        ],
+        "community_mod": [
+          "Monitored live platform operations and triaged user-reported issues across billing, payments, and order processing with clear written updates and fast root-cause escalation.",
+          "Translated complex digital product features and payment workflows into plain, easy-to-follow user guides and troubleshooting checklists.",
+          "Collaborated asynchronously across product and operations teams using structured tracking boards and documentation to keep issue queues organized.",
+          "Verified edge cases and system alerts proactively to prevent user disruption across high-volume merchant operations."
+        ],
+        "data_research": [
+          "Reconciled high-volume transaction records, subscription quotas, cashback adjustments, and multi-carrier shipping fee datasets across 8+ logistics integrations.",
+          "Audited data integrity across billing ledgers and ZIP code/tariff records, catching validation mismatches and eliminating recurring calculation errors.",
+          "Maintained clean structured logs, operational spreadsheets, and verification checklists to track operational health and daily accuracy.",
+          "Applied AI-assisted workflows and spreadsheet automation to organize operational data, verify edge cases, and accelerate routine reporting."
+        ]
+      }
+    },
+    {
+      "role": "Client Operations & Portal Administration Intern",
+      "originalTitle": "Full-Stack Developer Intern (Web Apps, QA & Client Collaboration)",
+      "company": "Crocodic",
+      "location": "Semarang, Indonesia",
+      "period": "Nov 2024 – Mar 2025",
+      "highlights": {
+        "admin_ops": [
+          "Collaborated directly with client stakeholders and internal teams to gather requirements, coordinate deliverables, and maintain transparent project checklists.",
+          "Verified Role-Based Access Control (RBAC) permissions across Admin, Staff, and Client accounts to ensure secure user onboarding and proper workspace governance.",
+          "Maintained well-organized release notes, documentation, and verification checklists so team handoffs stayed clear and auditable."
+        ],
+        "support_onboarding": [
+          "Worked directly with client teams to clarify workflow requirements, test client management portals, and validate smooth user onboarding across multiple account roles.",
+          "Audited user access permissions (Admin, Staff, Client) and authentication flows to prevent login/access issues for end-users.",
+          "Created clear written documentation and testing checklists to streamline client review cycles and issue resolution."
+        ],
+        "community_mod": [
+          "Coordinated closely with internal teams and external clients to gather feedback, document requests, and verify portal updates against expectations.",
+          "Managed role-permission validation (Admin, Staff, Client) to ensure safe community/workspace access control.",
+          "Maintained transparent written notes and checklists to keep async collaboration organized."
+        ],
+        "data_research": [
+          "Organized structured client data models and verified data accuracy across client management portals and admin dashboards.",
+          "Audited permission tables (Admin, Staff, Client) and documented validation checklists to prevent data access inconsistencies.",
+          "Prepared clear written progress notes and verification logs for team reviews."
+        ]
+      }
+    },
+    {
+      "role": "Documentation & Project Support Assistant",
+      "originalTitle": "Development Assistant (Documentation & Verification)",
+      "company": "Bakaran Project",
+      "location": "Remote, Indonesia",
+      "period": "2024",
+      "highlights": {
+        "admin_ops": [
+          "Authored clear, standardized operational and system documentation to keep internal stakeholders aligned on workflows, inputs, and status updates.",
+          "Coordinated pre-release verification checklists and resolved workflow blockers during feature rollouts."
+        ],
+        "support_onboarding": [
+          "Authored clear written reference guides covering system workflows, expected inputs, and common error states for teammates and stakeholders.",
+          "Tested user-facing workflows prior to rollout and documented resolutions for recurring edge cases."
+        ],
+        "community_mod": [
+          "Prepared clear written guides and troubleshooting references so team members could onboard quickly.",
+          "Supported smooth rollouts by organizing verification checklists and tracking open items."
+        ],
+        "data_research": [
+          "Standardized structured reference documentation and verified data formats across project deliverables.",
+          "Tracked verification checklists and logged discrepancies during pre-launch reviews."
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "school": "Universitas Terbuka (UT)",
+      "degree": "Undergraduate Student, Information Technology / Computer Science (Flexible Online Program)",
+      "period": "2026 – Present"
+    },
+    {
+      "school": "SMK Negeri 1 Purwokerto",
+      "degree": "Vocational Diploma in Software Engineering (PPLG)",
+      "period": "2022 – 2025"
+    }
+  ],
+  "additional": [
+    "Web3 Readiness: Active user of Discord, Telegram, non-custodial wallets, and block explorers; comfortable working with crypto-native teams and async remote operations.",
+    "Remote Setup: Reliable high-speed internet, dedicated home office, fluent with Google Workspace, Excel/Sheets, Notion, Slack, Jira/Trello, Loom/screen-recording SOPs, and AI productivity tools.",
+    "Languages: Bahasa Indonesia (Native), English (Strong Written & Reading for Async Communication, Documentation, and Chat/Ticket Support).",
+    "Achievement: 3rd Place – Web Technologies, Regency Student Competence Competition (LKS) 2024."
+  ]
+}

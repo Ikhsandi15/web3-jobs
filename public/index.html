@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web3 Admin Hunter — Non-Tech Monthly Jobs &amp; Tailored CV</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="status-dot" id="liveDot" aria-hidden="true"></span>
+        <div>
+          <div class="brand-title">WEB3 ADMIN HUNTER</div>
+          <div class="brand-sub">NON-TECH MONTHLY JOBS // REALISTIC MATCH ENGINE</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn btn-ghost" id="btnProfile" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Profile &amp; CV Studio
+        </button>
+        <a class="btn btn-ghost" id="btnExportCsv" href="/api/export.csv" download>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Export CSV
+        </a>
+        <button class="btn btn-primary" id="btnScan" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          <span id="btnScanText">Scan Live Jobs</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="kpi-grid" aria-label="Ringkasan hasil scan">
+        <div class="kpi-card kpi-highlight">
+          <div class="kpi-label">HIGH CHANCE (&ge;<span id="kpiThreshold">75</span>%)</div>
+          <div class="kpi-value tabular" id="kpiHigh">0</div>
+          <div class="kpi-meta">Target utama untuk di-apply</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">NON-TECH POOL</div>
+          <div class="kpi-value tabular" id="kpiPool">0</div>
+          <div class="kpi-meta">Dari <span id="kpiRaw" class="tabular">0</span> lowongan mentah</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">APPLIED / SAVED</div>
+          <div class="kpi-value tabular" id="kpiApplied">0</div>
+          <div class="kpi-meta" id="kpiAppliedMeta">0 applied · 0 saved</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">ACTIVE WEB3 BOARDS</div>
+          <div class="kpi-value tabular" id="kpiSources">0/0</div>
+          <div class="kpi-meta" id="kpiLastScan">Belum pernah scan</div>
+        </div>
+      </section>
+
+      <section class="toolbar">
+        <div class="search-wrap">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="searchInput" type="search" placeholder="Cari role, perusahaan, atau skill... (tekan /)" autocomplete="off" />
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Filter tier">
+          <button class="pill active" data-tier="high" type="button" aria-pressed="true">Target &ge;<span class="th-inline">75</span>%</button>
+          <button class="pill" data-tier="stretch" type="button" aria-pressed="false">Stretch 60–74%</button>
+          <button class="pill" data-tier="all" type="button" aria-pressed="false">Semua Non-Tech</button>
+          <button class="pill" data-tier="tracked" type="button" aria-pressed="false">Saved / Applied</button>
+        </div>
+
+        <select id="angleFilter" class="select-input" aria-label="Filter kategori CV">
+          <option value="all">Semua Kategori Role</option>
+          <option value="admin_ops">Admin / Operations / VA</option>
+          <option value="support_onboarding">User Support / Onboarding</option>
+          <option value="community_mod">Community / Moderator</option>
+          <option value="data_research">Data / Reconciliation / Compliance</option>
+        </select>
+
+        <div class="threshold-box" title="Atur batas minimum skor kecocokan">
+          <label for="thresholdRange">Min Skor: <strong class="tabular"><span id="thresholdVal">75</span>%</strong></label>
+          <input id="thresholdRange" type="range" min="60" max="90" step="1" value="75" />
+        </div>
+      </section>
+
+      <section class="list-header">
+        <div id="resultCount" class="result-count tabular">Menampilkan 0 lowongan</div>
+        <div class="legend">
+          <span class="legend-item"><span class="dot dot-emerald"></span>&ge;75% Realistis &amp; Cocok</span>
+          <span class="legend-item"><span class="dot dot-amber"></span>60–74% Stretch</span>
+        </div>
+      </section>
+
+      <section id="jobsList" class="jobs-list" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <!-- Slide-over Inspector Drawer -->
+  <div id="drawerBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+  <aside id="inspectorDrawer" class="drawer hidden" aria-label="Detail lowongan dan kit lamaran">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-kicker" id="dCompanySource">COMPANY // SOURCE</div>
+        <h2 class="drawer-title" id="dTitle">Job Title</h2>
+        <div class="drawer-meta" id="dMeta">Location · Full-Time</div>
+      </div>
+      <button class="icon-btn" id="btnCloseDrawer" type="button" aria-label="Tutup panel">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="action-bar">
+        <a id="dApplyLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Buka Form Apply
+        </a>
+        <a id="dCvLink" class="btn btn-emerald-outline" href="#" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          Buka Tailored CV (PDF)
+        </a>
+      </div>
+
+      <div class="tracker-bar">
+        <label class="micro-label" for="dStatusSelect">STATUS LAMARAN</label>
+        <div class="tracker-controls">
+          <select id="dStatusSelect" class="select-input">
+            <option value="new">New</option>
+            <option value="saved">Saved</option>
+            <option value="applied">Applied</option>
+            <option value="interview">Interview</option>
+            <option value="rejected">Rejected</option>
+          </select>
+          <input id="dNotesInput" class="text-input" type="text" placeholder="Catatan singkat (misal: sudah kirim + DM HR)..." />
+          <button id="btnSaveTracker" class="btn btn-ghost" type="button">Simpan</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="micro-label">BREAKDOWN SKOR KECOCOKAN</span>
+          <span class="score-pill tabular" id="dScoreTotal">0%</span>
+        </div>
+        <div id="dBreakdown" class="breakdown-list"></div>
+        <ul id="dWhyFit" class="why-list"></ul>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="micro-label">APPLICATION COPY KIT (SIAP TEMPEL)</span>
+          <div class="kit-tabs" role="tablist">
+            <button class="kit-tab active" data-kit="coverNote" type="button">Cover Note</button>
+            <button class="kit-tab" data-kit="dmPitch" type="button">DM Pitch</button>
+            <button class="kit-tab" data-kit="emailBody" type="button">Email</button>
+          </div>
+        </div>
+        <textarea id="dKitText" class="kit-textarea" rows="8" readonly></textarea>
+        <div class="kit-footer">
+          <span class="kit-hint" id="dKitAngle">Angle CV: Admin / Ops</span>
+          <button id="btnCopyKit" class="btn btn-ghost" type="button">Copy Teks</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="micro-label">RINGKASAN DESKRIPSI LOWONGAN</span>
+        </div>
+        <div id="dDescription" class="job-desc"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Profile & CV Studio Modal -->
+  <div id="modalBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+  <div id="profileModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-kicker">MASTER CV &amp; FILTER SETTINGS</div>
+        <h2 class="drawer-title" id="modalTitle">Profile &amp; CV Studio</h2>
+      </div>
+      <button class="icon-btn" id="btnCloseModal" type="button" aria-label="Tutup modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <div class="panel">
+        <div class="panel-head">
+          <span class="micro-label">4 VERSI CV KHUSUS WEB3 NON-TECH (SIAP PRINT PDF A4)</span>
+        </div>
+        <div id="cvAnglesGrid" class="angles-grid"></div>
+      </div>
+
+      <form id="profileForm" class="panel form-grid">
+        <div class="panel-head">
+          <span class="micro-label">KONTAK &amp; HANDLE WEB3 (MASUK OTOMATIS KE CV)</span>
+        </div>
+        <div class="field-row">
+          <label>Nama Lengkap<input name="fullName" class="text-input" required /></label>
+          <label>Email<input name="email" class="text-input" required /></label>
+        </div>
+        <div class="field-row">
+          <label>No. HP / WhatsApp<input name="phone" class="text-input" /></label>
+          <label>Lokasi &amp; Timezone<input name="location" class="text-input" /></label>
+        </div>
+        <div class="field-row">
+          <label>Telegram Handle (penting di Web3)<input name="telegram" class="text-input" placeholder="@username" /></label>
+          <label>Discord Handle<input name="discord" class="text-input" placeholder="username" /></label>
+        </div>
+        <div class="field-row">
+          <label>LinkedIn<input name="linkedin" class="text-input" /></label>
+          <label>Default Target Skor (%)<input name="minScoreThreshold" type="number" min="50" max="95" class="text-input" /></label>
+        </div>
+        <div class="form-actions">
+          <span id="profileSaveMsg" class="kit-hint"></span>
+          <button type="submit" class="btn btn-primary">Simpan &amp; Update CV</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

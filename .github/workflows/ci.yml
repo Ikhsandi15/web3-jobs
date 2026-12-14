@@ -1,0 +1,39 @@
+name: CI Quality Check
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/jobs.json'
+      - 'data/sent_jobs.json'
+      - 'output/**'
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Syntax check all source modules
+        run: |
+          for f in src/*.js; do
+            node --check "$f"
+          done
+
+      - name: Run unit & scoring tests
+        run: npm test
+
+      - name: Verify CV generation and GitHub Pages build
+        run: |
+          npm run cv
+          npm run build:pages
+          test -f dist/index.html
+          test -f dist/cv/CV_Ikhsandi_Web3_Admin.html

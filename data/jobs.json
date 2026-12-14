@@ -1,0 +1,1257 @@
+{
+  "lastScannedAt": "2026-12-14T16:40:16.636Z",
+  "stats": {
+    "totalFetched": 1662,
+    "nonTechCandidates": 15,
+    "highMatch": 11,
+    "stretch": 4,
+    "sourcesOk": 41,
+    "sourcesTotal": 41
+  },
+  "sourceResults": [
+    {
+      "name": "Greenhouse:OKX",
+      "ok": true,
+      "fetched": 408,
+      "ms": 2936,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Bybit",
+      "ok": true,
+      "fetched": 167,
+      "ms": 3003,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Coinbase",
+      "ok": true,
+      "fetched": 245,
+      "ms": 2774,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Ripple",
+      "ok": true,
+      "fetched": 98,
+      "ms": 1215,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:BitGo",
+      "ok": true,
+      "fetched": 50,
+      "ms": 826,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Fireblocks",
+      "ok": true,
+      "fetched": 37,
+      "ms": 1017,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Consensys",
+      "ok": true,
+      "fetched": 10,
+      "ms": 758,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Aptos Labs",
+      "ok": true,
+      "fetched": 7,
+      "ms": 663,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Gemini",
+      "ok": true,
+      "fetched": 5,
+      "ms": 454,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:LayerZero Labs",
+      "ok": true,
+      "fetched": 2,
+      "ms": 301,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:Bitpanda",
+      "ok": true,
+      "fetched": 26,
+      "ms": 1079,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:OpenZeppelin",
+      "ok": true,
+      "fetched": 9,
+      "ms": 480,
+      "error": null
+    },
+    {
+      "name": "Greenhouse:B2C2",
+      "ok": true,
+      "fetched": 3,
+      "ms": 229,
+      "error": null
+    },
+    {
+      "name": "Ashby:Polymarket",
+      "ok": true,
+      "fetched": 28,
+      "ms": 316,
+      "error": null
+    },
+    {
+      "name": "Ashby:Phantom",
+      "ok": true,
+      "fetched": 19,
+      "ms": 345,
+      "error": null
+    },
+    {
+      "name": "Ashby:Safe",
+      "ok": true,
+      "fetched": 15,
+      "ms": 347,
+      "error": null
+    },
+    {
+      "name": "Ashby:Alchemy",
+      "ok": true,
+      "fetched": 14,
+      "ms": 295,
+      "error": null
+    },
+    {
+      "name": "Ashby:Turnkey",
+      "ok": true,
+      "fetched": 13,
+      "ms": 369,
+      "error": null
+    },
+    {
+      "name": "Ashby:Morpho",
+      "ok": true,
+      "fetched": 10,
+      "ms": 296,
+      "error": null
+    },
+    {
+      "name": "Ashby:Uniswap Labs",
+      "ok": true,
+      "fetched": 7,
+      "ms": 333,
+      "error": null
+    },
+    {
+      "name": "Ashby:Helius",
+      "ok": true,
+      "fetched": 7,
+      "ms": 302,
+      "error": null
+    },
+    {
+      "name": "Ashby:Compound",
+      "ok": true,
+      "fetched": 4,
+      "ms": 307,
+      "error": null
+    },
+    {
+      "name": "Ashby:Paradigm",
+      "ok": true,
+      "fetched": 4,
+      "ms": 323,
+      "error": null
+    },
+    {
+      "name": "Ashby:Kalshi",
+      "ok": true,
+      "fetched": 44,
+      "ms": 292,
+      "error": null
+    },
+    {
+      "name": "Ashby:Sardine",
+      "ok": true,
+      "fetched": 33,
+      "ms": 63,
+      "error": null
+    },
+    {
+      "name": "Ashby:Paxos",
+      "ok": true,
+      "fetched": 24,
+      "ms": 67,
+      "error": null
+    },
+    {
+      "name": "Ashby:QuickNode",
+      "ok": true,
+      "fetched": 3,
+      "ms": 31,
+      "error": null
+    },
+    {
+      "name": "Ashby:Circle",
+      "ok": true,
+      "fetched": 3,
+      "ms": 33,
+      "error": null
+    },
+    {
+      "name": "Ashby:OpenSea",
+      "ok": true,
+      "fetched": 2,
+      "ms": 272,
+      "error": null
+    },
+    {
+      "name": "Ashby:Dune",
+      "ok": true,
+      "fetched": 1,
+      "ms": 43,
+      "error": null
+    },
+    {
+      "name": "Lever:Binance",
+      "ok": true,
+      "fetched": 4,
+      "ms": 884,
+      "error": null
+    },
+    {
+      "name": "Lever:CertiK",
+      "ok": true,
+      "fetched": 28,
+      "ms": 1161,
+      "error": null
+    },
+    {
+      "name": "Lever:CoinGecko",
+      "ok": true,
+      "fetched": 8,
+      "ms": 1047,
+      "error": null
+    },
+    {
+      "name": "Lever:Gate.io",
+      "ok": true,
+      "fetched": 24,
+      "ms": 1072,
+      "error": null
+    },
+    {
+      "name": "Lever:MoonPay",
+      "ok": true,
+      "fetched": 22,
+      "ms": 1392,
+      "error": null
+    },
+    {
+      "name": "Lever:SwissBorg",
+      "ok": true,
+      "fetched": 8,
+      "ms": 879,
+      "error": null
+    },
+    {
+      "name": "Lever:Immutable",
+      "ok": true,
+      "fetched": 3,
+      "ms": 218,
+      "error": null
+    },
+    {
+      "name": "CryptoJobsList RSS",
+      "ok": true,
+      "fetched": 100,
+      "ms": 312,
+      "error": null
+    },
+    {
+      "name": "CryptocurrencyJobs RSS",
+      "ok": true,
+      "fetched": 47,
+      "ms": 145,
+      "error": null
+    },
+    {
+      "name": "RemoteOK API",
+      "ok": true,
+      "fetched": 100,
+      "ms": 763,
+      "error": null
+    },
+    {
+      "name": "Himalayas API",
+      "ok": true,
+      "fetched": 20,
+      "ms": 196,
+      "error": null
+    }
+  ],
+  "jobs": [
+    {
+      "id": "bdacae0231b8c5",
+      "title": "Operations Associate",
+      "company": "CoinGecko",
+      "location": "Selangor (Remote)",
+      "isRemote": true,
+      "department": "Customer Support",
+      "employmentType": "Contract",
+      "salary": "",
+      "description": "Coingecko is a global leader in tracking cryptocurrency data. Operating since 2014, Coingecko has built the world's largest cryptocurrency data platform, tracking over 10,000 tokens across more than 400 exchanges, serving over 300 million page views in more than 100 countries. We are proud to have played a major part in mainstream awareness, adoption, and education of cryptocurrency globally.\n \nWe at Coingecko believe that cryptocurrency and blockchain will define the future of finance, bringing greater financial and economic freedom around the world. In anticipation of that future, Coingecko is building the foundation to scale cryptocurrency market data to serve billions.\n \nWe practice transparent salaries and a level structure at Coingecko:\nThe salary for the position is MYR 7,999.\nThis is a one year contract period for the role.\n What will you be doing?: This role requires shift work, including occasional night and graveyard shifts, to provide comprehensive support across different time zones. Customer Experience & Support: Provide accurate, timely, and personalised support to customer inquiries across channels, strictly adhering to SLAs and established SOPs—while identifying opportunities to improve them. Operational Execution: Follow and execute daily workflows with precision, using documented SOPs as a guide. When identifying gaps and/or inefficiencies, flag them proactively and suggest practical workarounds or improvements. Issue Escalation & Resolution: Proactively identify and escalate possible issues to superiors and communicate to all parties updates where necessary. Due Diligence: Assess listing applications based on defined listing criteria to ensure meeting company standards and guidelines. Cross-functional Collaboration: Work closely with internal teams to resolve customer-related matters and contribute to smoother operational handovers and insights. Reporting & Feedback Loop: Assist in tracking, documenting, and reporting key performance metrics, operational issues, and user feedback to internal teams to drive continuous improvement. Relationship Management: Maintain positive relationships with existing customers, project teams, exchanges, and partners to establish yourself as a trusted advisor. Serve as peer support in CoinGecko communities on social platforms (Telegram, Discord, etc). Continuous Learning & Adaptability: Stay current on crypto and Web3 industry changes. Be ready to adapt processes or raise relevant updates when trends affect operations. Plugged-in: Stay up-to-date with the latest industry trends, tools, and methodologies to continuously improve the quality and effectiveness of operations initiatives. What we look for in you?: Proven Track Record: You have at least 3 years of work experience in crypto, finance, accounting, consulting, or customer support roles, preferably in crypto, the fintech industry or start-up environments. Operations Skills: You have the foundational knowledge of multiple areas of the Operations functions - Customer Support, Curation, Due Diligence, Trend Analysis, Relationship Management, Presentation, etc. Cryptoassets Knowledge: You have the foundational knowledge of Bitcoin, Ethereum, DeFi, and NFT. You have used Dapps, exchanges, and other web3-related products. CRM and Blockchain Analytics Tools: You are proficient in using CRM and automation tools (e.g. Zendesk) and research tools such as Blockchain Explorers, DEX data aggregators, web analytics, etc. which is a plus. Industry Knowledge: You possess a general understanding of Web3 and DeFi and are actively learning more about news trends in the Crypto, Web3, and DeFi industries. Product Knowledge: You have a general understanding of CoinGecko’s products/services. Customer-first Mindset: You care deeply about user experience and are committed to resolving issues empathetically and accurately. Independent & Accountable: Able to manage your own time, work autonomously, and deliver high-quality work with minimal supervision after onboarding. Analytical & Data-driven: You should be curious about data and able to tell stories using data. Operational Excellence: You have a keen eye for detail and an exceptionally high bar for accuracy and quality. You also hold your peers to similar standards in their work. Strong Opinions, Loosely Held: You are humble in embracing better ideas from others, eager to make things better, and open to challenges and possibilities. Project Management: You take ownership of the projects by ensuring all deliverables and targets are met within the agreed timeline. Self Leadership: You are self-motivated and can work independently with minimal supervision after 6 months. You have a strong sense of self-leadership and are curious and creative in finding ways to improve existing projects and workflows. Problem-solving: You are passionate about solving problems faced by stakeholders together with strong empathy. People Skills: You are fluent in written and spoken English. You have",
+      "applyUrl": "https://jobs.lever.co/coingecko/58a6d423-10c2-4e14-8d0f-f99e990e1fa7",
+      "postedAt": "2026-11-12T03:45:24.792Z",
+      "source": "Lever (CoinGecko)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 98,
+        "tier": "high",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Role non-teknikal murni yang pas dengan fokus Admin/Ops/Support lo.",
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 30,
+            "max": 30,
+            "label": "Core Admin / Ops / VA Match",
+            "reason": "Judul langsung cocok dengan target utama Admin / Operations / Coordinator."
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 20,
+            "max": 20,
+            "level": "Entry / Junior Friendly",
+            "reason": "Level Entry/Assistant/Associate/Coordinator — peluang tembus screening sangat tinggi."
+          },
+          "remoteAndAsync": {
+            "score": 13,
+            "max": 15,
+            "region": "Selangor (Remote)",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply). Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi CoinGecko — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "05cbd9c8b427f6",
+      "title": "Entry Level Market Specialist ( Full Training Provide",
+      "company": "HILLSIDE ASSETS LIMITED",
+      "location": "Worldwide Remote",
+      "isRemote": true,
+      "department": "other, crypto, finance, remote, remote work, analyst, web3, bitcoin",
+      "employmentType": "Full-Time",
+      "salary": "$50,000–$70,000/yr",
+      "description": "Apply URL* https://hillside-assets.com/work/remoteok HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment. We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided. Your Responsibilities Assist in day-to-day market operations with mentor supervision. Observe and support trading processes on digital asset markets. Monitor price movements, liquidity, and market signals. Collect and organize internal data related to market activity. Review market news, indicators, and price charts. Work with analytical platforms and internal tools. Participate in team discussions and gradually develop market intuition. What We Offer Opportunity to join an early-stage international company. Fully remote work â no location restrictions. Flexible workload. Structured onboarding and practical learning from scratch. Access to real market data and professional tools. Step-by-step development with increasing responsibility over time. Continuous support from experienced market specialists. Ideal Candidate Has a strong interest in markets, digital assets, and financial analytics. Is eager to learn and develop practical skills in a real market environment. Comfortable working with numbers, data, and basic analytical tools. Able to follow structured processes and mentor guidance. Shows attention to detail and responsibility when working with information. Can manage time independently in a remote work format. Prior experience in trading is a plus, but not required. Please mention the word **WILLING** and tag RMTYzLjUyLjIwMi4y when applying to show you read the job post completely (#RMTYzLjUyLjIwMi4y). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+      "postedAt": "2026-12-08T15:23:45+00:00",
+      "source": "RemoteOK",
+      "sourceType": "general_board",
+      "scoring": {
+        "excluded": false,
+        "score": 88,
+        "tier": "high",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 23,
+            "max": 25,
+            "matchedSkills": [
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 5 klaster skill lo: Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy."
+          },
+          "barrierRealism": {
+            "score": 20,
+            "max": 20,
+            "level": "Entry / Junior Friendly",
+            "reason": "Level Entry/Assistant/Associate/Coordinator — peluang tembus screening sangat tinggi."
+          },
+          "remoteAndAsync": {
+            "score": 14,
+            "max": 15,
+            "region": "Worldwide Remote",
+            "reason": "Terbuka untuk Global / APAC / Remote dari Indonesia (UTC+7)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Listed: $50,000–$70,000/yr",
+            "reason": "Estimasi gaji dicantumkan secara transparan."
+          }
+        }
+      }
+    },
+    {
+      "id": "c70ab1d4c2e5cf",
+      "title": "IT & Security Support Analyst",
+      "company": "OpenZeppelin",
+      "location": "Remote",
+      "isRemote": true,
+      "department": "IT & Security",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "<div class=\"content-intro\"><h3><strong>About us</strong></h3> <p>OpenZeppelin is the security standard onchain finance is built on. Founded in 2015, our mission is to accelerate the world's transition to an open financial system, built on open standards and secured by rigorous research.</p> <p>Our open-source Contract Libraries have facilitated over $35 trillion in onchain value and are used by 10 of the top 10 tokenized money market funds and 9 of the top 10 stablecoins by market cap.</p> <p>We combine AI-native security tooling with deep research and a decade of audit expertise to support leading institutions and crypto-native teams shaping the next generation of digital assets like DTCC, Fidelity, Coinbase, Uniswap, Aave, the Ethereum Foundation, and many more across the full secure development lifecycle.</p> <p><span style=\"font-weight: 400, style=;\"><strong>Please note:</strong> Always refer to OpenZeppelin's official job page for the most accurate information about our open roles, as we have seen multiple third party job sites posting inaccurate information.</span></p></div><h3><strong>The IT &amp; Security Team<br></strong></h3> <p>OpenZeppelin is a leader in blockchain security, providing cutting-edge security audits and services to top Web3 organizations. Our Security and IT team plays a critical role in safeguarding our infrastructure, ensuring compliance, and enabling our distributed team with secure and efficient IT solutions.</p> <h3><strong>What you'll be doing</strong></h3> <p><strong>Security &amp; Compliance Support:</strong></p> <ul> <li>Assist in managing security tools, including endpoint security (e.g., MDM solutions like Jamf or Intune).</li> <li>Support implementation of security policies and procedures.</li> <li>Help with internal security audits and compliance documentation.</li> <li>Monitor system access and assist in enforcing security controls.</li> <li>Participate in incident response activities and learn best practices for handling security incidents.</li> </ul> <p><strong>IT Operations &amp; Support:</strong></p> <ul> <li>Help with onboarding and offboarding processes, including provisioning accounts and setting up workstations.</li> <li>Provide technical support for remote employees, troubleshooting basic IT and security issues.</li> <li>Maintain IT assets and document configurations.</li> <li>Assist with integrations, automations, and basic scripting tasks where applicable.</li> </ul> <p><strong>Growth &amp; Learning Opportunities:</strong></p> <ul> <li>Work closely with senior engineers to gain hands-on experience in IT security and compliance.</li> <li>Receive mentorship and training in security best practices, cloud security, and compliance frameworks.</li> <li>Contribute to internal security awareness initiatives.</li> </ul> <h3><strong>You have</strong></h3> <ul> <li>1-3 years of experience in IT or security-related roles (help desk, IT support, sysadmin, security analyst, etc.).</li> <li>1-2 years of experience with AWS or GCP.&nbsp;</li> <li>Basic knowledge of cloud platforms (AWS, Google Workspace) and security tools.</li> <li>Basic knowledge on security and configuration controls of AI tools ( claude/claude code, chatgpt/codex etc..)</li> <li>Some experience with IT administration, endpoint security, or identity/access management.</li> <li>Understanding of security best practices and a willingness to learn more about SOC 2, ISO 27001, and compliance frameworks.</li> <li>Good problem-solving skills and the ability to work in a remote-first team.</li> <li>Strong written and verbal communication skills.</li> </ul> <h3><strong>Nice to have</strong></h3> <ul> <li>Hands-on experience with MDM solutions (e.g., Jamf, Intune or others).</li> <li>Understanding of networking fundamentals (firewalls, VPNs, DNS).</li> <li>Certifications such as CompTIA Security+, Google IT Support, or AWS Cloud Practitioner.</li> <li>Exposure to security tools such as SIEM, EDR, or vulnerability scanners.</li> <li>Passion for cybersecurity and an eagerness to grow into a more senior role.</li> </ul> <h3><strong>Logistics:</strong></h3> <p><span style=\"font-weight: 400;\">Our interview process takes place on Google Meet and tends to consist of the following stages:</span></p> <ul> <li><span style=\"font-weight: 400;\">Recruiter Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Hiring Manager Interview (60 minutes)</span></li> <li><span style=\"font-weight: 400;\">Team Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Leadership Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Paid work trial (up to 20 hours of paid work)</span></li> <li><span style=\"font-weight: 400;\">Reference checks</span></li> </ul><div class=\"content-conclusion\"><section class=\"j-content\"> <div class=\"container\"> <h3 class=\"requirements\"><strong>Benefits</strong></h3> <ul> <li><span style=\"font-weight: 400; font-family: helvetica, arial, sans-serif;\">Meet your teammat",
+      "applyUrl": "https://openzeppelin.com/careers/opening/?gh_jid=8199598003",
+      "postedAt": "2026-11-17T14:41:10-05:00",
+      "source": "Greenhouse (OpenZeppelin)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 88,
+        "tier": "high",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 19,
+            "max": 20,
+            "level": "1+ yrs (Accessible)",
+            "reason": "Syarat pengalaman ringan (1+ tahun), masih masuk dengan rekam jejak operasional lo."
+          },
+          "remoteAndAsync": {
+            "score": 13,
+            "max": 15,
+            "region": "Remote",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply). Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi OpenZeppelin — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "ef75e12922d667",
+      "title": "Inbound Specialist II, Premium & Wealth",
+      "company": "Coinbase",
+      "location": "Remote - Singapore",
+      "isRemote": true,
+      "department": "Customer Experience",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase\" target=\"_blank\">Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.</p> <div id=\"fortidlp-input-element-parent\"></div></div><p>As an Inbound Specialist II, you'll join the Customer Experience team as a frontline specialist supporting Coinbase's highest-value customers, including High Net Worth and Ultra High Net Worth segments. You'll own inbound customer interactions across multiple channels, resolving complex issues with speed and accuracy while building trusted relationships that strengthen retention and satisfaction.</p> <p>&nbsp;</p> <p><strong>What you'll do:</strong></p> <ul> <li>Own inbound support for Premium and Wealth customers across phone, messaging, and email, investigating and resolving complex issues through to completion on first contact wherever possible.</li> <li>Build trusted, long-term relationships with high-value customers by proactively identifying needs, following up on open items, and guiding them to features and products that match their profile.</li> <li>Partner with Compliance, Risk, and cross-functional teams to navigate account issues within a regulated, non-advisory framework while maintaining fast and accurate resolution times.</li> <li>Drive root-cause analysis by leveraging customer data and feedback to surface defects, reduce friction, and improve the end-to-end customer experience.</li> <li>Develop and maintain deep expertise in Coinbase products, blockchain fundamentals, and the evolving crypto landscape to serve as a trusted subject matter expert for Premium and Wealth customers.</li> </ul> <p>&nbsp;</p> <p><strong>Required Skills and Experience:</strong></p> <ul> <li>1+ years of experience in a customer service or support role, including direct experience servicing high-value, VIP, or premium customer segments.</li> <li>Demonstrated ability to investigate and resolve complex customer issues across multiple channels (phone, email, messaging) in a fast-paced, high-volume environment.</li> <li>Working knowledge of blockchain, cryptocurrency, staking, self-custody, or digital assets, as well as traditional financial products such as equities, fixed income, or wealth management services.</li> <li>Professional proficiency in at least one language beyond English, written and verbal.</li> <li>Willingness to work flexible schedules, including nights and weekends, to support the 24/7 nature of cryptocurrency markets.</li> <li>Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Pay Transparency Notice:</strong>The target annual <strong>base</strong> salary for this position can range as detailed below. Total compensation may <strong>also</strong> include bonus eligibility and benefits (including medical, dental, and vision).</p></div><div class=\"title\">Annual base salary range (excluding bonus):</div><div class=\"pay-range\"><span>$72,700</span><span class=\"divider\">&mdash;</span><span>$72,700 SGD</span></div></div></div><div class=\"content-conclusion\"><ul> <li style=\"font-style: italic; font-size: 8pt;\"><strong><em>Application Limit: </em></strong>Candidates may submit a maximum of 3 applications within a 6-month period.</li> <li style=\"font-style: italic; font-size: 8pt;\"><span style=\"font-size: 8pt;\"><em><strong>Equal Opportunity Employer: </strong>Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.</em></span></li> <li style=\"font-style: italic; font-size: 8pt;\"><span style=\"font-size: 8pt;\"><em><strong>US Applicants: </strong>View<a href=\"https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf\"> Employee Rights</a>,<a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf\"> Know Your Rights",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8348533?gh_jid=8348533",
+      "postedAt": "2026-11-06T18:07:34-05:00",
+      "source": "Greenhouse (Coinbase)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 88,
+        "tier": "high",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 19,
+            "max": 20,
+            "level": "1+ yrs (Accessible)",
+            "reason": "Syarat pengalaman ringan (1+ tahun), masih masuk dengan rekam jejak operasional lo."
+          },
+          "remoteAndAsync": {
+            "score": 13,
+            "max": 15,
+            "region": "Remote - Singapore",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply). Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi Coinbase — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "877c8f8d183a94",
+      "title": "Complaints Analyst III",
+      "company": "Coinbase",
+      "location": "Remote - Singapore",
+      "isRemote": true,
+      "department": "Customer Experience",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase\" target=\"_blank\">Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.</p> <div id=\"fortidlp-input-element-parent\"></div></div><p><br>The Global Complaints team is divided into three units, namely&nbsp; Consumer Complaints, Regulatory Complaints and Litigation Support. Each unit is made up of L3+ complaints analysts responsible for production work - they are expected to accurately review and respond to complaints within service levels.</p> <p><strong>What you’ll be doing (ie. job duties):</strong></p> <ul> <li>Investigate and resolve assigned consumer, regulatory, or litigation support complaints by gathering relevant account data, transaction history, and customer communications within defined SLA timelines.</li> <li>Follow documented procedures and workflows to respond to complaints accurately and empathetically, using available tools including Salesforce and Athena.</li> <li>Escalate complex or unclear cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment - escalation paths exist and you are expected to use them.</li> <li>Maintain accurate and complete case records, including investigation notes, resolution rationale, and customer communications.</li> <li>Submit cases for QC review before closure and apply feedback to continuously improve quality scores.</li> <li>Communicate with customers and internal team members in a clear, accurate, and empathetic manner.</li> <li>Participate in team meetings, calibration sessions, and training to stay aligned on process updates and quality expectations.</li> <li>Flag recurring complaint patterns or potential process gaps to your Supervisor or Lead - you are not expected to redesign processes, but your observations are valued.</li> <li>Complete all mandatory training and nesting requirements within defined timelines.</li> <li>Work within defined shift patterns as required by the business.</li> </ul> <p><strong>What we look for in you (ie. job requirements):&nbsp;</strong></p> <ul> <li>Motivated by Coinbase's mission and committed to delivering a fair resolution for every customer.</li> <li>1–2 years of relevant experience in customer service, complaints handling, financial services, or a related field.&nbsp;</li> <li>Strong written communication skills - you will draft complaint responses that are clear, accurate, and empathetic.</li> <li>Attention to detail and the ability to follow documented procedures accurately, while knowing when to escalate.</li> <li>Good understanding of your domain with the ability to apply company policies and procedures to resolve routine issues.</li> <li>Comfortable working in a structured, high-volume environment with defined SLAs and quality targets.</li> <li>Willingness to learn - you will receive structured training, nesting support, and ongoing coaching.</li> <li>Ability to work independently on assigned tasks with basic direction, and seek guidance when needed.</li> <li>Must be able to read, write, and speak in English.</li> <li>Must work a defined shift as required by the business.</li> <li>Embraces AI for productivity: willing to use AI tools for common tasks and applies sound judgment to AI output.</li> </ul> <p><strong>Nice to haves:</strong></p> <ul> <li>Experience with Salesforce, Jira, Google Workspace, or similar case management tools.</li> <li>Background in financial services, crypto, fintech, or regulated industries.</li> <li>Familiarity with complaint handling regulations (e.g., FCA, MAS, CFPB, CBI requirements).</li> <li>Basic understanding of Coinbase's products and services and the crypto ecosystem.</li> <li>Experience working in a QC/QA environment where work is reviewed before release.</li> <li>Additional language skills relevant to Coinbase's global customer base.</li> </ul> <p><br><span data-sheets-root=\"1\">P79391</span></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Pay Transparency Notice:</strong> The target annual <strong>base</strong> salary for this position can range as detailed below. Total compensation may<strong> </strong>also include equity and bonus eligibility and benefits (including medical, dental, and visi",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8439396?gh_jid=8439396",
+      "postedAt": "2026-12-03T22:43:01-05:00",
+      "source": "Greenhouse (Coinbase)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 86,
+        "tier": "high",
+        "recommendedCvAngle": "data_research",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 23,
+            "max": 25,
+            "matchedSkills": [
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 5 klaster skill lo: Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy."
+          },
+          "barrierRealism": {
+            "score": 19,
+            "max": 20,
+            "level": "2+ yrs (Accessible)",
+            "reason": "Syarat pengalaman ringan (2+ tahun), masih masuk dengan rekam jejak operasional lo."
+          },
+          "remoteAndAsync": {
+            "score": 13,
+            "max": 15,
+            "region": "Remote - Singapore",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply). Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi Coinbase — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "7fb4a0d9500b67",
+      "title": "Commercial Operations Associate",
+      "company": "CleanSpark",
+      "location": "Remote (Global)",
+      "isRemote": true,
+      "department": "Web3",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "CleanSpark is looking to hire a Commercial Operations Associate to join their team. This is a full-time position that is 100% remote with no geographical restrictions. Work remotely from anywhere.",
+      "applyUrl": "https://cryptocurrencyjobs.co/operations/cleanspark-commercial-operations-associate/",
+      "postedAt": "2026-11-20T06:00:00.000Z",
+      "source": "CryptocurrencyJobs.co",
+      "sourceType": "web3_board",
+      "scoring": {
+        "excluded": false,
+        "score": 86,
+        "tier": "high",
+        "recommendedCvAngle": "admin_ops",
+        "whyYouFit": [
+          "Role non-teknikal murni yang pas dengan fokus Admin/Ops/Support lo.",
+          "Pengalaman lo di Komerce & Crocodic (Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 30,
+            "max": 30,
+            "label": "Core Admin / Ops / VA Match",
+            "reason": "Judul langsung cocok dengan target utama Admin / Operations / Coordinator."
+          },
+          "skillMatch": {
+            "score": 13,
+            "max": 25,
+            "matchedSkills": [
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy"
+            ],
+            "reason": "Cocok dengan 3 klaster skill lo: Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy."
+          },
+          "barrierRealism": {
+            "score": 20,
+            "max": 20,
+            "level": "Entry / Junior Friendly",
+            "reason": "Level Entry/Assistant/Associate/Coordinator — peluang tembus screening sangat tinggi."
+          },
+          "remoteAndAsync": {
+            "score": 14,
+            "max": 15,
+            "region": "Remote (Global)",
+            "reason": "Terbuka untuk Global / APAC / Remote dari Indonesia (UTC+7)."
+          },
+          "salarySignal": {
+            "score": 9,
+            "max": 10,
+            "type": "Full-Time",
+            "reason": "Tipe kerja Full-Time/Part-Time bulanan."
+          }
+        }
+      }
+    },
+    {
+      "id": "788bbcaf502d9f",
+      "title": "DeFi Operations Specialist",
+      "company": "Bullish",
+      "location": "Remote / Check Listing",
+      "isRemote": true,
+      "department": "Web3",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "Bullish is looking to hire a DeFi Operations Specialist to join their team. This is a full-time position that can be based in Grand Cayman, or New York NY.",
+      "applyUrl": "https://cryptocurrencyjobs.co/operations/bullish-defi-operations-specialist/",
+      "postedAt": "2026-11-20T06:00:00.000Z",
+      "source": "CryptocurrencyJobs.co",
+      "sourceType": "web3_board",
+      "scoring": {
+        "excluded": false,
+        "score": 84,
+        "tier": "high",
+        "recommendedCvAngle": "admin_ops",
+        "whyYouFit": [
+          "Role non-teknikal murni yang pas dengan fokus Admin/Ops/Support lo.",
+          "Pengalaman lo di Komerce & Crocodic (Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy) langsung nyambung.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 30,
+            "max": 30,
+            "label": "Core Admin / Ops / VA Match",
+            "reason": "Judul langsung cocok dengan target utama Admin / Operations / Coordinator."
+          },
+          "skillMatch": {
+            "score": 18,
+            "max": 25,
+            "matchedSkills": [
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 4 klaster skill lo: Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy, QA & Attention to Detail."
+          },
+          "barrierRealism": {
+            "score": 15,
+            "max": 20,
+            "level": "Entry / Mid-Friendly",
+            "reason": "Tidak terlihat syarat pengalaman berat; realistis untuk dilamar."
+          },
+          "remoteAndAsync": {
+            "score": 12,
+            "max": 15,
+            "region": "Remote / Check Listing",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply)."
+          },
+          "salarySignal": {
+            "score": 9,
+            "max": 10,
+            "type": "Full-Time",
+            "reason": "Tipe kerja Full-Time/Part-Time bulanan."
+          }
+        }
+      }
+    },
+    {
+      "id": "14f993b2e62545",
+      "title": "Senior Associate",
+      "company": "Gate.io",
+      "location": "Global-NAG2 (Remote)",
+      "isRemote": true,
+      "department": "Gate Ventures",
+      "employmentType": "Full-time remote",
+      "salary": "",
+      "description": "About Us:\nGate is one of the world’s top5 largest digital asset exchanges by trading volume and users, serving a greater mission to accelerate cryptocurrency adoption and increase the freedom of money.\nAre you looking to be a part of the blockchain industry and contribute to the crypto-currency revolution that is changing the world?\n\n\n\n\n Role Overview: We are looking for a Senior Associate to support deal execution and portfolio management at Gate Ventures. This position involves hands-on sourcing, diligence, and working closely with Partners on high-impact investments. Key Responsibilities: Source potential investments through network, research, and proactive outreach. Conduct in-depth due diligence on protocols, teams, markets, and token models. Build financial models, analyze on-chain data, and prepare investment memos. Support deal negotiation, term sheet drafting, and closing processes. Monitor and support existing portfolio companies, including performance tracking and founder assistance. Contribute to market research, thesis development, and internal reporting. Assist in pipeline management and weekly updates on opportunities. Qualifications and Requirements : 3–5 years of experience in venture capital, investment banking, private equity, or crypto operations/research (prior crypto VC or protocol experience strongly preferred). Strong analytical skills with proficiency in on-chain tools (e.g., Dune, Nansen), token economics, and market trend analysis. Demonstrated ability to evaluate early-stage crypto projects and identify emerging narratives. Excellent written and verbal communication skills, including experience preparing investment recommendations. Crypto-native mindset with active participation in the ecosystem (e.g., contributions to protocols, public writing, or community involvement). Bachelor's degree in Finance, Economics, Computer Science, or related field; CFA or similar a plus.",
+      "applyUrl": "https://jobs.lever.co/gate/76f72a07-c5d4-404e-af59-15b66a05297c",
+      "postedAt": "2026-01-09T04:26:44.120Z",
+      "source": "Lever (Gate.io)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 84,
+        "tier": "high",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 15,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional. (Catatan: level Senior/Manager, persaingan lebih ketat.)"
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy"
+            ],
+            "reason": "Cocok dengan 5 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 20,
+            "max": 20,
+            "level": "Entry / Junior Friendly",
+            "reason": "Level Entry/Assistant/Associate/Coordinator — peluang tembus screening sangat tinggi."
+          },
+          "remoteAndAsync": {
+            "score": 14,
+            "max": 15,
+            "region": "Global-NAG2 (Remote)",
+            "reason": "Terbuka untuk Global / APAC / Remote dari Indonesia (UTC+7)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi Gate.io — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "7b7460555875de",
+      "title": "Senior Sales Associate, API (L3)",
+      "company": "CoinGecko",
+      "location": "Singapore (Remote)",
+      "isRemote": true,
+      "department": "Sales",
+      "employmentType": "Full-time",
+      "salary": "",
+      "description": "Coingecko is a global leader in tracking cryptocurrency data. Operating since 2014, Coingecko has built the world's largest cryptocurrency data platform, tracking over 10,000 tokens across more than 400 exchanges, serving over 300 million page views in more than 100 countries, and handling more than 45 billion API calls every month. We are proud to have played a major part in mainstream awareness, adoption, and education of cryptocurrency globally.\n \nWe at Coingecko believe that cryptocurrency and blockchain will define the future of finance, bringing greater financial and economic freedom around the world. In anticipation of that future, Coingecko is building the foundation to scale cryptocurrency market data to serve billions.\n\n\nThis role is open to candidates who are based in Singapore only. For more junior candidates, the hiring team may assess you as a Mid-Level candidate (L2). We practice transparent salaries and a level structure at CoinGecko: Annual OTE (50-50 base/commission split): \nL3 Annual OTE – SGD 188,427\nL2 Annual OTE – SGD 115,785\n Learn more about our level structure at CoinGecko's Career Progression.\n What You Will Be Doing: API Sales: Drive the full sales cycle for API products, from prospecting and initial contact to negotiation and closing. Manage complex and high-value sales opportunities to consistently meet and exceed individual sales quotas. Revenue Growth: Actively drive revenue growth by identifying upsell and cross-sell opportunities within existing accounts. Develop strategies to expand client usage of API plans and features, maximizing long-term value. Sales Strategy: Provide valuable input into the sales strategy by sharing frontline insights on market trends, client feedback, and competitive positioning. Execute the go-to-market plan to penetrate target segments effectively. Sales Forecasting: Maintain an accurate and timely sales forecast for your individual pipeline. Provide clear updates on deal progress and potential risks to sales leadership to assist in broader forecasting efforts. Lead Generation: Proactively generate and qualify new business leads through targeted outreach, networking, and collaboration with the Growth team. Manage and nurture a pipeline of prospects to ensure consistent deal flow. Relationship Management: Build and nurture strong, long-lasting relationships with key client stakeholders, including technical teams and decision-makers. Ensure a seamless onboarding experience and act as a trusted advisor to clients. Solutioning & Technical Scoping: Lead the technical scoping process with prospective clients to deeply understand their needs. Develop and present tailored API solution proposals that align with their business goals, technical requirements, and budget. Market Research: Stay informed on market trends, competitor activities, and new API use cases. Share insights with the sales and product teams to help refine our offerings and sales approach. Sales Reporting & Analytics: Maintain accurate records of all sales activities in the CRM. Prepare regular reports on individual performance, pipeline status, and key deal metrics for review with management. Sales Operations & Process Optimization: Adhere to sales processes and maintain excellent CRM hygiene. Contribute to continuous improvement of the team's existing professional standards. Create playbooks from scratch, and not just building upon existing ones. Collaboration: Work closely with Product, Engineering, Operations and other teams to ensure technical feasibility, smooth implementation, and high levels of client satisfaction. Coaching: Act as a mentor for junior-mid sales team members and interns, providing guidance on deal strategy, product knowledge, and effective sales techniques. You are required to support any ad hoc tasks as required by the company. What We Look For In You: Proven Track Record: You have 3-5 years of experience in Enterprise SaaS sales, consistently exceeding targets, ideally in startups or fintech. You have strong technical sales expertise and are comfortable engaging with CTOs, Product Managers, and engineers. Education: Bachelor’s degree in marketing, business, or related field is a plus. Product Knowledge: You have a strong understanding of CoinGecko’s API product, customer needs, and the crypto/blockchain landscape. Sales Knowledge: You are proficient in the full sales lifecycle (prospecting, nurturing, closing), pipeline management, and sales reporting. Familiarity with Data Tools: You are proficient in CRM tools (e.g., HubSpot) and use data to manage your pipeline and sales activities effectively. Familiarity with API Products: You have a strong understanding of API products, SaaS metrics (ARR, churn, etc.), and common customer use cases for APIs. Strategy & Research Skills: You have strong market research, competitor analysis, and GTM strategy experience. You use a data-driven approach to forecasting and optimizing performance, with the ability to translate sales ",
+      "applyUrl": "https://jobs.lever.co/coingecko/0377eb17-81a9-426d-b2d9-eec27809935a",
+      "postedAt": "2026-11-13T08:53:39.115Z",
+      "source": "Lever (CoinGecko)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 82,
+        "tier": "high",
+        "recommendedCvAngle": "admin_ops",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 15,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional. (Catatan: level Senior/Manager, persaingan lebih ketat.)"
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 20,
+            "max": 20,
+            "level": "Entry / Junior Friendly",
+            "reason": "Level Entry/Assistant/Associate/Coordinator — peluang tembus screening sangat tinggi."
+          },
+          "remoteAndAsync": {
+            "score": 12,
+            "max": 15,
+            "region": "Singapore (Remote)",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi CoinGecko — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "c6478c02d4c7af",
+      "title": "Customer Support Analyst",
+      "company": "Allium",
+      "location": "Remote / Check Listing",
+      "isRemote": true,
+      "department": "Web3",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "Allium is looking to hire a Customer Support Analyst to join their team. This is a full-time position",
+      "applyUrl": "https://cryptocurrencyjobs.co/finance/allium-customer-support-analyst/",
+      "postedAt": "2026-11-20T06:00:00.000Z",
+      "source": "CryptocurrencyJobs.co",
+      "sourceType": "web3_board",
+      "scoring": {
+        "excluded": false,
+        "score": 81,
+        "tier": "high",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Role non-teknikal murni yang pas dengan fokus Admin/Ops/Support lo.",
+          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy) langsung nyambung.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 27,
+            "max": 30,
+            "label": "Support / Community / Compliance Ops",
+            "reason": "Role non-teknikal support/community/ops yang sangat ramah masuk dari latar belakang admin & CS."
+          },
+          "skillMatch": {
+            "score": 18,
+            "max": 25,
+            "matchedSkills": [
+              "Support & Troubleshooting",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 4 klaster skill lo: Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy, QA & Attention to Detail."
+          },
+          "barrierRealism": {
+            "score": 15,
+            "max": 20,
+            "level": "Entry / Mid-Friendly",
+            "reason": "Tidak terlihat syarat pengalaman berat; realistis untuk dilamar."
+          },
+          "remoteAndAsync": {
+            "score": 12,
+            "max": 15,
+            "region": "Remote / Check Listing",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply)."
+          },
+          "salarySignal": {
+            "score": 9,
+            "max": 10,
+            "type": "Full-Time",
+            "reason": "Tipe kerja Full-Time/Part-Time bulanan."
+          }
+        }
+      }
+    },
+    {
+      "id": "b6129582a8d1bc",
+      "title": "SOC Analyst",
+      "company": "MoonPay",
+      "location": "Bengaluru, Karnataka",
+      "isRemote": false,
+      "department": "Security Operations",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "About MoonPay\nMoonPay is for builders with something to prove.\nThis isn't a \"work on cool crypto stuff\" company. It's a high-standards, high-velocity, high-accountability company building the operating system for value movement. If the internet moves information, we move value: crypto, stablecoins, tokenized assets, and whatever comes next. Four offerings make that real: fund, tokenize, trade, and spend. 30M+ customers and 500+ ecosystem partners run on us. Licensed in the U.S. Regulated across the UK, EU, Canada, and Australia.\nAI is the default operating mode here. It's woven into every role, and we expect you to use it daily. It handles the manual work so you can deliver on what actually matters.\nYou'll thrive here if outcomes excite you more than process, if impact motivates you more than titles, and if you want hard problems, real ownership, and teammates who love winning, building, and doing it together.\nThe bar is high. The pace is real. We're building for what's next, for humans and agents. \n\nRecent recognition:\n\nForbes' America's Best Startup Employers 2026 . \n2nd in Crypto Services on Fortune's inaugural Crypto 100\nThe Sunday Times Best Places to Work two years running\n\nResearch has shown that women are less likely than men to apply for this role if they do not have experience in 100% of these areas. Please know that this list is indicative, and that we would still love to hear from you even if you feel that you are only a 75% match. Skills can be learned, diversity cannot.\n\n\nLocations Supported 🌍\nIndia - Bengaluru\n\nRelocation available: No\nWork pattern:\nThis role will be on-site\nRotational Shifts\n24x7 follow-the-sun model\n\nAbout the Opportunity\n👉Join the Security Operations Center as a SOC Analyst, a critical frontline role responsible for protecting the organization against security threats and operational disruptions across 24×7 rotation. You'll be at the intersection of security and operations, monitoring real-time alerts, investigating suspicious activity, responding to incidents, and supporting infrastructure operations. This role is perfect for someone who thrives in a fast-paced environment where multiple security and IT issues can converge at once, and who wants to build deep expertise across both security-focused and operational-support workflows.\nWhat You Will Do\nMonitor real-time security alerts and investigate suspicious network, endpoint, and cloud activity through SIEM queries and threat-analysis tools to detect emerging threats.\n\nIdentify, declare, document, and escalate security incidents in line with established incident-response (IR) playbooks, ensuring rapid containment and remediation.\n\nAnalyze and remediate email-based threats including phishing, malware, spoofing attempts, and manage endpoint device security through EDR workflows and MDM policies.\n\nAct as the first-line point of contact for IT requests including password resets, account unlocks, hardware provisioning, email/collaboration-platform issues, and application access problems\nMaintain accurate and timely ticket documentation, case notes, and incident summaries, contribute to runbook improvements, process documentation, and knowledge base articles to support team efficiency.\nMonitor external attack surface including brand-impersonation activity, fraudulent domain registrations, social-engineering threats, and validate honeytoken decoys to detect unauthorized lateral-movement attempts.\n\nAbout You\nMust-have experience and skills\n2+ years of hands-on experience in a Security Operations Center, security monitoring, or incident-response role, demonstrated ability to triage alerts, investigate incidents, and execute incident-response procedures.\nExperience investigating data-exfiltration indicators including unusual file transfers, large data-volume anomalies, credential harvesting attempts, and unauthorized cloud-service access\nSolid understanding of IT infrastructure concepts including networks (IP, DNS, ports, protocols), endpoints (macOS), and identity systems (IAM, SSO, MFA).\nExperience with incident-response frameworks (MITRE ATT&CK), incident-command models and familiarity with ticketing systems (Jira, Linear or similar).\nDetail-oriented with strong documentation discipline. Able to write clear, concise incident summaries and shift notes, reliable follow-through on tasks and comfortable asking clarifying questions rather than making assumptions.\nProactive problem-solver and analytical-thinker with sound judgment about when to escalate vs. when to investigate further.\n\nNice-to-have experience\nBachelor's degree in Cybersecurity, Computer Science or Information Technology.\nProficiency with Okta for SSO/authentication workflows, admin console operations, and user access management is highly preferred.\nExperience with Jamf for Apple/macOS device management\nExposure to Google SecOps, DoControl, Code42 and Cloudflare email security.\n ",
+      "applyUrl": "https://jobs.lever.co/moonpay/afd16810-d0e7-49f9-9c17-c7b8eedaf361",
+      "postedAt": "2026-08-26T14:53:02.300Z",
+      "source": "Lever (MoonPay)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 76,
+        "tier": "high",
+        "recommendedCvAngle": "data_research",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools) langsung nyambung."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 23,
+            "max": 25,
+            "matchedSkills": [
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 5 klaster skill lo: Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy."
+          },
+          "barrierRealism": {
+            "score": 15,
+            "max": 20,
+            "level": "Entry / Mid-Friendly",
+            "reason": "Tidak terlihat syarat pengalaman berat; realistis untuk dilamar."
+          },
+          "remoteAndAsync": {
+            "score": 7,
+            "max": 15,
+            "region": "Bengaluru, Karnataka",
+            "reason": "Lokasi Bengaluru, Karnataka — perlu cek fleksibilitas remote. Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi MoonPay — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "2a2f0e29b3b05d",
+      "title": "SEA P2P Business Development Specialist",
+      "company": "Bybit",
+      "location": "APAC - Remote",
+      "isRemote": true,
+      "department": "Fiat Team",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "<div class=\"content-intro\"><p><strong>About Us</strong></p> <div data-page-id=\"HladdPLXIoNz4nxkqkCuk4rAs8v\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d\">Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.</div> <div class=\"ace-line ace-line old-record-id-IF06dI0MPoBwYfxbZ4zui13HsoC\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-X5EbdOwvMoYuOmxQBbuueUEDsDd\">Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.</div> <div class=\"ace-line ace-line old-record-id-LtVud2dO7oglqJxxZoOucqjJsPc\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-RMHkdm4bPo66l3xMVO8ui1o8sle\">Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.</div> </div></div><div data-page-id=\"QFCUdzHItoj4Zcx5KYxuqwEws9g\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div data-lark-html-role=\"root\"> <p><strong>About&nbsp;Us</strong></p> <p>&nbsp;</p> <p>Established&nbsp;in&nbsp;2018,&nbsp;Bybit&nbsp;is&nbsp;one&nbsp;of&nbsp;the&nbsp;world's&nbsp;leading&nbsp;cryptocurrency&nbsp;exchanges&nbsp;and&nbsp;digital&nbsp;financial&nbsp;platforms,&nbsp;serving&nbsp;over&nbsp;90&nbsp;million&nbsp;users&nbsp;across&nbsp;more&nbsp;than&nbsp;200&nbsp;countries&nbsp;and&nbsp;regions.&nbsp;Powered&nbsp;by&nbsp;world-class&nbsp;technology&nbsp;and&nbsp;a&nbsp;user-first&nbsp;mindset,&nbsp;Bybit&nbsp;delivers&nbsp;a&nbsp;seamless&nbsp;ecosystem&nbsp;across&nbsp;trading,&nbsp;payments,&nbsp;wealth&nbsp;management,&nbsp;custody,&nbsp;institutional&nbsp;services,&nbsp;and&nbsp;Web3&nbsp;—&nbsp;connecting&nbsp;users&nbsp;to&nbsp;the&nbsp;future&nbsp;of&nbsp;digital&nbsp;finance.</p> <p>&nbsp;</p> <p>Our&nbsp;core&nbsp;values&nbsp;define&nbsp;how&nbsp;we&nbsp;build.&nbsp;We&nbsp;listen,&nbsp;care&nbsp;and&nbsp;improve&nbsp;to&nbsp;create&nbsp;products&nbsp;and&nbsp;experiences&nbsp;that&nbsp;put&nbsp;users&nbsp;first.&nbsp;Backed&nbsp;by&nbsp;a&nbsp;global&nbsp;team&nbsp;of&nbsp;ambitious&nbsp;builders,&nbsp;problem-solvers,&nbsp;and&nbsp;innovators,&nbsp;we&nbsp;foster&nbsp;a&nbsp;high-performance&nbsp;and&nbsp;fast-moving&nbsp;environment&nbsp;where&nbsp;talent&nbsp;is&nbsp;empowered&nbsp;to&nbsp;drive&nbsp;real&nbsp;impact&nbsp;at&nbsp;the&nbsp;global&nbsp;scale.&nbsp;Supported&nbsp;by&nbsp;24/7&nbsp;multilingual&nbsp;customer&nbsp;service&nbsp;and&nbsp;a&nbsp;strong&nbsp;commitment&nbsp;to&nbsp;innovation,&nbsp;we&nbsp;are&nbsp;shaping&nbsp;the&nbsp;future&nbsp;of&nbsp;finance&nbsp;through&nbsp;technology,&nbsp;collaboration,&nbsp;and&nbsp;bold&nbsp;execution.</p> <p>&nbsp;</p> <p>Today,&nbsp;Bybit&nbsp;is&nbsp;recognized&nbsp;as&nbsp;one&nbsp;of&nbsp;the&nbsp;most&nbsp;trusted&nbsp;and&nbsp;transparent&nbsp;platforms&nbsp;in&nbsp;the&nbsp;digital&nbsp;asset&nbsp;industry,&nbsp;continuing&nbsp;to&nbsp;expand&nbsp;its&nbsp;global&nbsp;presence&nbsp;while&nbsp;building&nbsp;the&nbsp;infrastructure&nbsp;for&nbsp;the&nbsp;next&nbsp;generation&nbsp;of&nbsp;financial&nbsp;services.</p> <p>&nbsp;</p> <p><strong>The&nbsp;Role</strong></p> <p>&nbsp;</p> <p>We&nbsp;are&nbsp;seeking&nbsp;a&nbsp;well-connected&nbsp;P2P&nbsp;Business&nbsp;Development&nbsp;Specialist&nbsp;to&nbsp;expand&nbsp;Bybit’s&nbsp;merchant&nbsp;network,&nbsp;strengthen&nbsp;liquidity,&nbsp;and&nbsp;drive&nbsp;local&nbsp;market&nbsp;adoption&nbsp;in&nbsp;Vietnam&nbsp;and&nbsp;Indonesia.</p> <p>&nbsp;</p> <p>Working&nbsp;closely&nbsp;with&nbsp;the&nbsp;regional&nbsp;team,&nbsp;you&nbsp;will&nbsp;identify,&nbsp;onboard,&nbsp;and&nbsp;activate&nbsp;merchants,&nbsp;support&nbsp;community&nbsp;and&nbsp;education&nbsp;initiatives,&nbsp;and&nbsp;develop&nbsp;sustainable&nbsp;liquidity&nbsp;in&nbsp;Vietnamese&nbsp;dong&nbsp;(VND)&nbsp;and&nbsp;Indonesian&nbsp;rupiah&nbsp;(IDR)&nbsp;markets,&nbsp;depending&nbsp;on&nbsp;your&nbsp;market&nbsp;coverage.</p> <p>&nbsp;</p> <p>The&nbsp;ideal&nbsp;candidate&nbsp;brings&nbsp;strong&nbsp;local&nbsp;knowledge&nbsp;and&nbsp;relationships&nbsp;across&nbsp;trading,&nbsp;fi",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5030329101",
+      "postedAt": "2026-12-07T01:55:19-05:00",
+      "source": "Greenhouse (Bybit)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 73,
+        "tier": "stretch",
+        "recommendedCvAngle": "admin_ops",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy) langsung nyambung.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 13,
+            "max": 25,
+            "matchedSkills": [
+              "Support & Troubleshooting",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy"
+            ],
+            "reason": "Cocok dengan 3 klaster skill lo: Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy."
+          },
+          "barrierRealism": {
+            "score": 15,
+            "max": 20,
+            "level": "Entry / Mid-Friendly",
+            "reason": "Tidak terlihat syarat pengalaman berat; realistis untuk dilamar."
+          },
+          "remoteAndAsync": {
+            "score": 14,
+            "max": 15,
+            "region": "APAC - Remote",
+            "reason": "Terbuka untuk Global / APAC / Remote dari Indonesia (UTC+7)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi Bybit — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "68a61e36b9d2c4",
+      "title": "Risk & Monitoring Analyst IV",
+      "company": "Coinbase",
+      "location": "Remote (Global)",
+      "isRemote": true,
+      "department": "Web3",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "Tags: Web3 Jobs • Web3 Analyst Jobs • Blockchain Compliance Jobs • Cryptocurrency Quality Assurance Jobs • Web3 Operations Jobs • Web3 Remote Jobs • Cryptocurrency Web3 Jobs • Blockchain Stablecoin Jobs • Cryptocurrency Risk Jobs As a Risk & Monitoring Analyst IV on the Operational Risk and Controls (ORC) team within Global Financial Crimes Operations (GFCO), you'll own quality assurance reviews of TMS investigations that support Coinbase's AML/CFT program. You'll strengthen consistency in case execution, surface procedural gaps, and partner across Operations, Compliance, Analytics, and Learning & Development to turn quality insights into measurable operational improvements. What you'll do: Review TMS cases against established QA rubrics, including core sampling for regulatory filings (SARs) and risk-based sampling across priority compliance areas. Lead calibration sessions, office hours, and structured analyst support to drive consistency and deepen understanding of complex procedural requirements. Conduct root cause analysis on thematic quality issues and translate findings into actionable recommendations for process, training, and procedural updates. Partner with second line of defense stakeholders and deliver timely, well-supported responses to review and audit findings. Build and present weekly metrics, dashboards, and trend analyses that highlight risks, performance themes, and improvement opportunities to senior stakeholders. Train new joiners, validate practice cases, and provide structured feedback to accelerate analyst readiness and quality performance. Required Skills and Experience: 6+ years of experience in quality assurance, quality control, audit, or financial crime investigations within a regulated financial services environment. Working knowledge of BSA/AML laws, regulations, and requirements, with demonstrated ability to apply risk-based judgment when reviewing complex investigations. ACAMS certification or equivalent AML qualification. Proven experience producing compliance metrics, dashboards, and performance reporting for operational and compliance stakeholders (proficiency in Google Sheets/Excel and Google Slides/PowerPoint). Track record of presenting QA findings, root cause analyses, and procedural recommendations to senior compliance and operations leaders across multiple regions. Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. Pay Transparency Notice: The target annual base salary for this position can range as detailed below. Total compensation mayalso include equity and bonus eligibility and benefits (including medical, dental, and vision). Annual base salary range (excluding equity and bonus):£55,620—£61,800 GBP Apply here 👉 Risk & Monitoring Analyst IV",
+      "applyUrl": "https://cryptojobslist.com/jobs/risk-monitoring-analyst-iv-remote-uk-at-coinbase",
+      "postedAt": null,
+      "source": "CryptoJobsList",
+      "sourceType": "web3_board",
+      "scoring": {
+        "excluded": false,
+        "score": 73,
+        "tier": "stretch",
+        "recommendedCvAngle": "data_research",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 4,
+            "max": 20,
+            "level": "6+ yrs (High Barrier)",
+            "reason": "Minta 6+ tahun pengalaman; cukup ketat untuk masuk 75%+."
+          },
+          "remoteAndAsync": {
+            "score": 14,
+            "max": 15,
+            "region": "Remote (Global)",
+            "reason": "Terbuka untuk Global / APAC / Remote dari Indonesia (UTC+7)."
+          },
+          "salarySignal": {
+            "score": 9,
+            "max": 10,
+            "type": "Full-Time",
+            "reason": "Tipe kerja Full-Time/Part-Time bulanan."
+          }
+        }
+      }
+    },
+    {
+      "id": "ecaa343fa4e3ff",
+      "title": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
+      "company": "OKX",
+      "location": "APAC; EMEA; Remote Roles - EMEA",
+      "isRemote": true,
+      "department": "Compliance",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div data-page-id=\"doxusokjWsaOkSCIjzixAfRM3sd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div data-page-id=\"doxusokjWsaOkSCIjzixAfRM3sd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div data-page-id=\"doxusokjWsaOkSCIjzixAfRM3sd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"><br> <div data-page-id=\"Kpucdjv7JoAcSZxSf7PuRl5Yscb\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\"> <div data-page-id=\"PNNZdiw4Yo1ZOmx8btbucw8qsLG\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <h2 class=\"heading-2 ace-line old-record-id-ARMWdtKDIowwlyxaSOuuzEqssIf\"><strong>Who We Are</strong></h2> </div> </div> <div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\"> <div data-page-id=\"Kpucdjv7JoAcSZxSf7PuRl5Yscb\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.</div> <div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.</div> <div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">Across our multiple offices globally, we are united by our core principles: <em>We Before Me</em>, <em>Do the Right Thing</em>, and <em>Get Things Done</em>. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.</div> </div> </div> <div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\"> <div data-page-id=\"PNNZdiw4Yo1ZOmx8btbucw8qsLG\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <h2 class=\"heading-2 ace-line old-record-id-PiRwdXFmiomeQDxx0RUuDGJ1sag\"><strong>About the Team&nbsp;</strong></h2> <div data-page-id=\"PUz8dsYgXoBvf0xYlgmuyZIBshe\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusgSebi39fXJTkq8htr2bIxr\">The Compliance function at OKX is responsible for the overall compliance program and culture of the company. We’re a team of risk-minded problem solvers who advise the business on the company’s regulatory obligations and enterprise risk.</div> </div> <h2 class=\"heading-2 ace-line old-record-id-PiRwdXFmiomeQDxx0RUuDGJ1sag\"><strong>About the Opportunity</strong></h2> <div class=\"ace-line ace-line old-record-id-NQ1gdeOLNoEsm2xDroWukiwGs3g\"> <div data-page-id=\"PUz8dsYgXoBvf0xYlgmuyZIBshe\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxus2JQzD8BSasWaKljzWvftZe\">The successful candidate will have prior transaction monitoring/investigations experience in the financial services, FinTech or cryptocurrency industries. You will help support the Special Investigations team, focusing on analyzing blockchain data to identify potential illicit activities, money laundering and terrorist financing, involving cryptocurrencies. The job requires a mix of technical expertise, investigative skills, and knowledge of crypto markets and blockchain technology.</div> </div> </div> <div class=\"ace-line ace-line old-record-id-GEUbd7sWzobkyGxnNNAufQyQsXe\">&nbsp;</div> <h2 class=\"heading-2 ace-line old-record-id-HytwdMMd1o5PQtxqi9QudDSMsWV\"><strong>What You’ll Be Doing</strong><strong> </strong></h2> <div data-page-id=\"PUz8dsYgXoBvf0xYlgmuyZIBshe\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <ul class=\"list-bullet1\"> <li class=\"ace-line ace-line old-record-id-U0CUdj8yGondcyx5peGuw9RPsMg\" data-list=\"bullet\"> <div>Conduct in-depth investigations of complex AML cases, ensuring thorough analysis and adherence to regulatory requirements, through investigation of blockchain transactions to track and identify suspicious or illicit activities such as money laundering, and other",
+      "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8012599003",
+      "postedAt": "2026-10-05T00:55:28-04:00",
+      "source": "Greenhouse (OKX)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 71,
+        "tier": "stretch",
+        "recommendedCvAngle": "data_research",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy) langsung nyambung.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Support / Community / Compliance Ops",
+            "reason": "Role non-teknikal support/community/ops yang sangat ramah masuk dari latar belakang admin & CS. (Catatan: level Senior/Manager, persaingan lebih ketat.)"
+          },
+          "skillMatch": {
+            "score": 18,
+            "max": 25,
+            "matchedSkills": [
+              "Support & Troubleshooting",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 4 klaster skill lo: Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy, QA & Attention to Detail."
+          },
+          "barrierRealism": {
+            "score": 8,
+            "max": 20,
+            "level": "Senior / Manager",
+            "reason": "Title meminta level Senior/Manager."
+          },
+          "remoteAndAsync": {
+            "score": 14,
+            "max": 15,
+            "region": "APAC; EMEA; Remote Roles - EMEA",
+            "reason": "Terbuka untuk Global / APAC / Remote dari Indonesia (UTC+7)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi OKX — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    },
+    {
+      "id": "bfa5a13efd3a8e",
+      "title": "Support Engineering Manager",
+      "company": "Sardine",
+      "location": "North America (Remote)",
+      "isRemote": true,
+      "department": "Support Engineering / Support Engineering",
+      "employmentType": "FullTime",
+      "salary": "",
+      "description": "Who we are:\n\nSardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardine’s platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices, 800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward Jones, ZoomInfo, and Checkout.com rely on Sardine to secure and grow trust in their products.\n\n\n\nOur culture:\n\n - We hire talented, self-motivated individuals with extreme ownership and high growth orientation. \n\n - We value performance and not hours worked. We believe you shouldn't have to miss your family dinner, your kid's school play, friends get-together, or doctor's appointments for the sake of adhering to an arbitrary work schedule.\n\n - We're a remote-first team spread across time zones, so no office to report to - work from wherever helps you do your best work. Just a couple of things to keep in mind: pay is based on where you're located, and you'll need to keep a home base in the country you're hired in. So while we love the \"coffee shop today, mountains tomorrow\" life, this isn't a passport-optional, work-from-anywhere-on-Earth kind of remote - think flexible within your country, not borderless.\n\n\n\nLocation\n\n - Remote - United States, West Coast preferred\n\n\n\nAbout the role\n\nWe're looking for a Support Engineering Manager to own and scale the technical support experience at Sardine. This role sits at the intersection of deep technical ownership, people leadership, and operational excellence. You'll lead a team of Support Engineers who resolve complex issues across Sardine's API-driven fraud and payments platform, while building the processes, tooling, and culture that enable the team to operate at a high level across global time zones.\n\nYou'll be a player-coach with a strong technical foundation, someone who has written code before, understands systems at depth, and isn't afraid to get into the weeds of a hard problem. You know how to lead people, but your instinct is always to understand the technical reality first. You've worked in startups and know what it means to move fast, own outcomes, and build things that didn't exist before. The ideal candidate brings the structure and experience of a larger company with the scrappiness and bias for action of a startup operator.\n\n\n\nWhat you'll be doing\n\n - Lead, coach, and develop a team of Support Engineers, driving accountability, continuous growth, and a high-performance culture\n\n - Own service delivery end-to-end, acting as the primary escalation point for complex technical issues and enterprise customer situations\n\n - Get hands-on when it counts, diving into tickets, debugging API issues, joining customer calls, and leading incident response alongside your team\n\n - Build and enforce operational processes including incident management, escalation playbooks, and internal quality review frameworks\n\n - Define and track team metrics and dashboards, using data to identify trends, surface systemic issues, and drive continuous improvement\n\n - Partner with Engineering, Product, and Customer Success to advocate for customer needs and influence platform improvements\n\n - Champion AI and automation adoption, including Pylon's AI Assistant, to improve team productivity and service quality\n\n - Lead hiring, onboarding, and career development to scale the support organization as Sardine grows\n\n - Represent the support function in cross-functional forums and contribute to strategic decisions with customer insights and operational data\n   \n   \n\nWhat you'll bring\n\n - 7+ years in technical support, support engineering, software engineering, or a related technical role, ideally with a background that includes hands-on development or engineering experience\n\n - 3+ years managing technical support teams, including performance management and coaching\n\n - Hands-on technical background, prior software development experience is a strong plus\n\n - Proficiency with SQL and REST APIs; comfortable using debugging and observability tools\n\n - Experience in both startup and larger company environments\n\n - Experience running high-volume support operations with enterprise SLAs and on-call responsibilities\n\n - Able to go deep technically and lead people effectively, both matter in this role\n\n - Track record of building or improving processes around incident response, escalations, and service quality\n\n - Bachelor's degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience\n\n\n\nBenefits we offer:\n\n - Generous compensation in cash and equity\n\n - Early exercise for all options, including pre-vested\n\n - Work from anywhere: Remote-first Culture\n\n - Flexible paid time off and Year-end break\n\n - Health insurance, dental, and vision coverage for ",
+      "applyUrl": "https://jobs.ashbyhq.com/sardine/b9119961-806c-40d9-a38f-b9df69ecf684/application",
+      "postedAt": "2026-07-22T20:50:48.580+00:00",
+      "source": "Ashby (Sardine)",
+      "sourceType": "company_ats",
+      "scoring": {
+        "excluded": false,
+        "score": 70,
+        "tier": "stretch",
+        "recommendedCvAngle": "support_onboarding",
+        "whyYouFit": [
+          "Pengalaman lo di Komerce & Crocodic (Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows) langsung nyambung.",
+          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 15,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional. (Catatan: level Senior/Manager, persaingan lebih ketat.)"
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 8,
+            "max": 20,
+            "level": "Senior / Manager",
+            "reason": "Title meminta level Senior/Manager."
+          },
+          "remoteAndAsync": {
+            "score": 12,
+            "max": 15,
+            "region": "North America (Remote)",
+            "reason": "Posisi Remote (pastikan cek zona waktu saat apply)."
+          },
+          "salarySignal": {
+            "score": 10,
+            "max": 10,
+            "type": "Verified Web3 Company (Monthly)",
+            "reason": "Langsung dari career portal resmi Sardine — gaji bulanan resmi & aman dari scam."
+          }
+        }
+      }
+    }
+  ]
+}
