@@ -1,9 +1,9 @@
 {
-  "lastScannedAt": "2026-12-14T16:40:16.636Z",
+  "lastScannedAt": "2026-12-14T16:56:05.508Z",
   "stats": {
-    "totalFetched": 1662,
-    "nonTechCandidates": 15,
-    "highMatch": 11,
+    "totalFetched": 1667,
+    "nonTechCandidates": 13,
+    "highMatch": 9,
     "stretch": 4,
     "sourcesOk": 41,
     "sourcesTotal": 41
@@ -13,287 +13,287 @@
       "name": "Greenhouse:OKX",
       "ok": true,
       "fetched": 408,
-      "ms": 2936,
+      "ms": 864,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
       "fetched": 167,
-      "ms": 3003,
+      "ms": 846,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
       "fetched": 245,
-      "ms": 2774,
+      "ms": 1287,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
       "fetched": 98,
-      "ms": 1215,
+      "ms": 449,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
       "fetched": 50,
-      "ms": 826,
+      "ms": 527,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
-      "fetched": 37,
-      "ms": 1017,
+      "fetched": 41,
+      "ms": 315,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
       "fetched": 10,
-      "ms": 758,
+      "ms": 163,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 663,
+      "ms": 118,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 454,
+      "ms": 118,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
       "ok": true,
       "fetched": 2,
-      "ms": 301,
+      "ms": 52,
       "error": null
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
       "fetched": 26,
-      "ms": 1079,
+      "ms": 201,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
       "fetched": 9,
-      "ms": 480,
+      "ms": 115,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
       "fetched": 3,
-      "ms": 229,
+      "ms": 50,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
       "fetched": 28,
-      "ms": 316,
+      "ms": 119,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
       "fetched": 19,
-      "ms": 345,
+      "ms": 123,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
       "fetched": 15,
-      "ms": 347,
+      "ms": 74,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 295,
+      "ms": 67,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 369,
+      "ms": 58,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
       "fetched": 10,
-      "ms": 296,
+      "ms": 44,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 333,
+      "ms": 99,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 302,
+      "ms": 26,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 307,
+      "ms": 126,
       "error": null
     },
     {
       "name": "Ashby:Paradigm",
       "ok": true,
       "fetched": 4,
-      "ms": 323,
+      "ms": 27,
       "error": null
     },
     {
       "name": "Ashby:Kalshi",
       "ok": true,
       "fetched": 44,
-      "ms": 292,
+      "ms": 68,
       "error": null
     },
     {
       "name": "Ashby:Sardine",
       "ok": true,
       "fetched": 33,
-      "ms": 63,
+      "ms": 33,
       "error": null
     },
     {
       "name": "Ashby:Paxos",
       "ok": true,
       "fetched": 24,
-      "ms": 67,
+      "ms": 36,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 31,
+      "ms": 24,
       "error": null
     },
     {
       "name": "Ashby:Circle",
       "ok": true,
-      "fetched": 3,
-      "ms": 33,
+      "fetched": 4,
+      "ms": 55,
       "error": null
     },
     {
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 272,
+      "ms": 58,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 43,
+      "ms": 67,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 884,
+      "ms": 271,
       "error": null
     },
     {
       "name": "Lever:CertiK",
       "ok": true,
       "fetched": 28,
-      "ms": 1161,
+      "ms": 314,
       "error": null
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 8,
-      "ms": 1047,
+      "ms": 511,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 1072,
+      "ms": 352,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
       "fetched": 22,
-      "ms": 1392,
+      "ms": 392,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
       "ok": true,
       "fetched": 8,
-      "ms": 879,
+      "ms": 65,
       "error": null
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
       "fetched": 3,
-      "ms": 218,
+      "ms": 67,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 312,
+      "ms": 734,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
       "fetched": 47,
-      "ms": 145,
+      "ms": 503,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
       "fetched": 100,
-      "ms": 763,
+      "ms": 704,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 196,
+      "ms": 441,
       "error": null
     }
   ],
@@ -373,7 +373,7 @@
       "department": "other, crypto, finance, remote, remote work, analyst, web3, bitcoin",
       "employmentType": "Full-Time",
       "salary": "$50,000–$70,000/yr",
-      "description": "Apply URL* https://hillside-assets.com/work/remoteok HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment. We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided. Your Responsibilities Assist in day-to-day market operations with mentor supervision. Observe and support trading processes on digital asset markets. Monitor price movements, liquidity, and market signals. Collect and organize internal data related to market activity. Review market news, indicators, and price charts. Work with analytical platforms and internal tools. Participate in team discussions and gradually develop market intuition. What We Offer Opportunity to join an early-stage international company. Fully remote work â no location restrictions. Flexible workload. Structured onboarding and practical learning from scratch. Access to real market data and professional tools. Step-by-step development with increasing responsibility over time. Continuous support from experienced market specialists. Ideal Candidate Has a strong interest in markets, digital assets, and financial analytics. Is eager to learn and develop practical skills in a real market environment. Comfortable working with numbers, data, and basic analytical tools. Able to follow structured processes and mentor guidance. Shows attention to detail and responsibility when working with information. Can manage time independently in a remote work format. Prior experience in trading is a plus, but not required. Please mention the word **WILLING** and tag RMTYzLjUyLjIwMi4y when applying to show you read the job post completely (#RMTYzLjUyLjIwMi4y). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "Apply URL* https://hillside-assets.com/work/remoteok HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment. We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided. Your Responsibilities Assist in day-to-day market operations with mentor supervision. Observe and support trading processes on digital asset markets. Monitor price movements, liquidity, and market signals. Collect and organize internal data related to market activity. Review market news, indicators, and price charts. Work with analytical platforms and internal tools. Participate in team discussions and gradually develop market intuition. What We Offer Opportunity to join an early-stage international company. Fully remote work â no location restrictions. Flexible workload. Structured onboarding and practical learning from scratch. Access to real market data and professional tools. Step-by-step development with increasing responsibility over time. Continuous support from experienced market specialists. Ideal Candidate Has a strong interest in markets, digital assets, and financial analytics. Is eager to learn and develop practical skills in a real market environment. Comfortable working with numbers, data, and basic analytical tools. Able to follow structured processes and mentor guidance. Shows attention to detail and responsibility when working with information. Can manage time independently in a remote work format. Prior experience in trading is a plus, but not required. Please mention the word **WILLING** and tag RNTIuMTY1LjEwMS4yMDY= when applying to show you read the job post completely (#RNTIuMTY1LjEwMS4yMDY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "applyUrl": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
       "postedAt": "2026-12-08T15:23:45+00:00",
       "source": "RemoteOK",
@@ -542,70 +542,6 @@
             "max": 20,
             "level": "1+ yrs (Accessible)",
             "reason": "Syarat pengalaman ringan (1+ tahun), masih masuk dengan rekam jejak operasional lo."
-          },
-          "remoteAndAsync": {
-            "score": 13,
-            "max": 15,
-            "region": "Remote - Singapore",
-            "reason": "Posisi Remote (pastikan cek zona waktu saat apply). Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
-          },
-          "salarySignal": {
-            "score": 10,
-            "max": 10,
-            "type": "Verified Web3 Company (Monthly)",
-            "reason": "Langsung dari career portal resmi Coinbase — gaji bulanan resmi & aman dari scam."
-          }
-        }
-      }
-    },
-    {
-      "id": "877c8f8d183a94",
-      "title": "Complaints Analyst III",
-      "company": "Coinbase",
-      "location": "Remote - Singapore",
-      "isRemote": true,
-      "department": "Customer Experience",
-      "employmentType": "Full-Time",
-      "salary": "",
-      "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase\" target=\"_blank\">Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.</p> <div id=\"fortidlp-input-element-parent\"></div></div><p><br>The Global Complaints team is divided into three units, namely&nbsp; Consumer Complaints, Regulatory Complaints and Litigation Support. Each unit is made up of L3+ complaints analysts responsible for production work - they are expected to accurately review and respond to complaints within service levels.</p> <p><strong>What you’ll be doing (ie. job duties):</strong></p> <ul> <li>Investigate and resolve assigned consumer, regulatory, or litigation support complaints by gathering relevant account data, transaction history, and customer communications within defined SLA timelines.</li> <li>Follow documented procedures and workflows to respond to complaints accurately and empathetically, using available tools including Salesforce and Athena.</li> <li>Escalate complex or unclear cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment - escalation paths exist and you are expected to use them.</li> <li>Maintain accurate and complete case records, including investigation notes, resolution rationale, and customer communications.</li> <li>Submit cases for QC review before closure and apply feedback to continuously improve quality scores.</li> <li>Communicate with customers and internal team members in a clear, accurate, and empathetic manner.</li> <li>Participate in team meetings, calibration sessions, and training to stay aligned on process updates and quality expectations.</li> <li>Flag recurring complaint patterns or potential process gaps to your Supervisor or Lead - you are not expected to redesign processes, but your observations are valued.</li> <li>Complete all mandatory training and nesting requirements within defined timelines.</li> <li>Work within defined shift patterns as required by the business.</li> </ul> <p><strong>What we look for in you (ie. job requirements):&nbsp;</strong></p> <ul> <li>Motivated by Coinbase's mission and committed to delivering a fair resolution for every customer.</li> <li>1–2 years of relevant experience in customer service, complaints handling, financial services, or a related field.&nbsp;</li> <li>Strong written communication skills - you will draft complaint responses that are clear, accurate, and empathetic.</li> <li>Attention to detail and the ability to follow documented procedures accurately, while knowing when to escalate.</li> <li>Good understanding of your domain with the ability to apply company policies and procedures to resolve routine issues.</li> <li>Comfortable working in a structured, high-volume environment with defined SLAs and quality targets.</li> <li>Willingness to learn - you will receive structured training, nesting support, and ongoing coaching.</li> <li>Ability to work independently on assigned tasks with basic direction, and seek guidance when needed.</li> <li>Must be able to read, write, and speak in English.</li> <li>Must work a defined shift as required by the business.</li> <li>Embraces AI for productivity: willing to use AI tools for common tasks and applies sound judgment to AI output.</li> </ul> <p><strong>Nice to haves:</strong></p> <ul> <li>Experience with Salesforce, Jira, Google Workspace, or similar case management tools.</li> <li>Background in financial services, crypto, fintech, or regulated industries.</li> <li>Familiarity with complaint handling regulations (e.g., FCA, MAS, CFPB, CBI requirements).</li> <li>Basic understanding of Coinbase's products and services and the crypto ecosystem.</li> <li>Experience working in a QC/QA environment where work is reviewed before release.</li> <li>Additional language skills relevant to Coinbase's global customer base.</li> </ul> <p><br><span data-sheets-root=\"1\">P79391</span></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Pay Transparency Notice:</strong> The target annual <strong>base</strong> salary for this position can range as detailed below. Total compensation may<strong> </strong>also include equity and bonus eligibility and benefits (including medical, dental, and visi",
-      "applyUrl": "https://www.coinbase.com/careers/positions/8439396?gh_jid=8439396",
-      "postedAt": "2026-12-03T22:43:01-05:00",
-      "source": "Greenhouse (Coinbase)",
-      "sourceType": "company_ats",
-      "scoring": {
-        "excluded": false,
-        "score": 86,
-        "tier": "high",
-        "recommendedCvAngle": "data_research",
-        "whyYouFit": [
-          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools) langsung nyambung.",
-          "Syarat pengalaman ringan (entry/associate-friendly), peluang lolos CV screening tinggi.",
-          "Ramah remote dari Indonesia (UTC+7) & kerja berbasis teks/async."
-        ],
-        "breakdown": {
-          "roleFit": {
-            "score": 21,
-            "max": 30,
-            "label": "Non-Tech Coordinator / Specialist",
-            "reason": "Role non-teknikal pendukung operasional."
-          },
-          "skillMatch": {
-            "score": 23,
-            "max": 25,
-            "matchedSkills": [
-              "Support & Troubleshooting",
-              "Ops & Admin Workflows",
-              "Async Collaboration Tools",
-              "Web3 / Crypto Literacy",
-              "QA & Attention to Detail"
-            ],
-            "reason": "Cocok dengan 5 klaster skill lo: Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy."
-          },
-          "barrierRealism": {
-            "score": 19,
-            "max": 20,
-            "level": "2+ yrs (Accessible)",
-            "reason": "Syarat pengalaman ringan (2+ tahun), masih masuk dengan rekam jejak operasional lo."
           },
           "remoteAndAsync": {
             "score": 13,
@@ -936,68 +872,6 @@
             "max": 10,
             "type": "Full-Time",
             "reason": "Tipe kerja Full-Time/Part-Time bulanan."
-          }
-        }
-      }
-    },
-    {
-      "id": "b6129582a8d1bc",
-      "title": "SOC Analyst",
-      "company": "MoonPay",
-      "location": "Bengaluru, Karnataka",
-      "isRemote": false,
-      "department": "Security Operations",
-      "employmentType": "Full-Time",
-      "salary": "",
-      "description": "About MoonPay\nMoonPay is for builders with something to prove.\nThis isn't a \"work on cool crypto stuff\" company. It's a high-standards, high-velocity, high-accountability company building the operating system for value movement. If the internet moves information, we move value: crypto, stablecoins, tokenized assets, and whatever comes next. Four offerings make that real: fund, tokenize, trade, and spend. 30M+ customers and 500+ ecosystem partners run on us. Licensed in the U.S. Regulated across the UK, EU, Canada, and Australia.\nAI is the default operating mode here. It's woven into every role, and we expect you to use it daily. It handles the manual work so you can deliver on what actually matters.\nYou'll thrive here if outcomes excite you more than process, if impact motivates you more than titles, and if you want hard problems, real ownership, and teammates who love winning, building, and doing it together.\nThe bar is high. The pace is real. We're building for what's next, for humans and agents. \n\nRecent recognition:\n\nForbes' America's Best Startup Employers 2026 . \n2nd in Crypto Services on Fortune's inaugural Crypto 100\nThe Sunday Times Best Places to Work two years running\n\nResearch has shown that women are less likely than men to apply for this role if they do not have experience in 100% of these areas. Please know that this list is indicative, and that we would still love to hear from you even if you feel that you are only a 75% match. Skills can be learned, diversity cannot.\n\n\nLocations Supported 🌍\nIndia - Bengaluru\n\nRelocation available: No\nWork pattern:\nThis role will be on-site\nRotational Shifts\n24x7 follow-the-sun model\n\nAbout the Opportunity\n👉Join the Security Operations Center as a SOC Analyst, a critical frontline role responsible for protecting the organization against security threats and operational disruptions across 24×7 rotation. You'll be at the intersection of security and operations, monitoring real-time alerts, investigating suspicious activity, responding to incidents, and supporting infrastructure operations. This role is perfect for someone who thrives in a fast-paced environment where multiple security and IT issues can converge at once, and who wants to build deep expertise across both security-focused and operational-support workflows.\nWhat You Will Do\nMonitor real-time security alerts and investigate suspicious network, endpoint, and cloud activity through SIEM queries and threat-analysis tools to detect emerging threats.\n\nIdentify, declare, document, and escalate security incidents in line with established incident-response (IR) playbooks, ensuring rapid containment and remediation.\n\nAnalyze and remediate email-based threats including phishing, malware, spoofing attempts, and manage endpoint device security through EDR workflows and MDM policies.\n\nAct as the first-line point of contact for IT requests including password resets, account unlocks, hardware provisioning, email/collaboration-platform issues, and application access problems\nMaintain accurate and timely ticket documentation, case notes, and incident summaries, contribute to runbook improvements, process documentation, and knowledge base articles to support team efficiency.\nMonitor external attack surface including brand-impersonation activity, fraudulent domain registrations, social-engineering threats, and validate honeytoken decoys to detect unauthorized lateral-movement attempts.\n\nAbout You\nMust-have experience and skills\n2+ years of hands-on experience in a Security Operations Center, security monitoring, or incident-response role, demonstrated ability to triage alerts, investigate incidents, and execute incident-response procedures.\nExperience investigating data-exfiltration indicators including unusual file transfers, large data-volume anomalies, credential harvesting attempts, and unauthorized cloud-service access\nSolid understanding of IT infrastructure concepts including networks (IP, DNS, ports, protocols), endpoints (macOS), and identity systems (IAM, SSO, MFA).\nExperience with incident-response frameworks (MITRE ATT&CK), incident-command models and familiarity with ticketing systems (Jira, Linear or similar).\nDetail-oriented with strong documentation discipline. Able to write clear, concise incident summaries and shift notes, reliable follow-through on tasks and comfortable asking clarifying questions rather than making assumptions.\nProactive problem-solver and analytical-thinker with sound judgment about when to escalate vs. when to investigate further.\n\nNice-to-have experience\nBachelor's degree in Cybersecurity, Computer Science or Information Technology.\nProficiency with Okta for SSO/authentication workflows, admin console operations, and user access management is highly preferred.\nExperience with Jamf for Apple/macOS device management\nExposure to Google SecOps, DoControl, Code42 and Cloudflare email security.\n ",
-      "applyUrl": "https://jobs.lever.co/moonpay/afd16810-d0e7-49f9-9c17-c7b8eedaf361",
-      "postedAt": "2026-08-26T14:53:02.300Z",
-      "source": "Lever (MoonPay)",
-      "sourceType": "company_ats",
-      "scoring": {
-        "excluded": false,
-        "score": 76,
-        "tier": "high",
-        "recommendedCvAngle": "data_research",
-        "whyYouFit": [
-          "Pengalaman lo di Komerce & Crocodic (Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools) langsung nyambung."
-        ],
-        "breakdown": {
-          "roleFit": {
-            "score": 21,
-            "max": 30,
-            "label": "Non-Tech Coordinator / Specialist",
-            "reason": "Role non-teknikal pendukung operasional."
-          },
-          "skillMatch": {
-            "score": 23,
-            "max": 25,
-            "matchedSkills": [
-              "Support & Troubleshooting",
-              "Ops & Admin Workflows",
-              "Async Collaboration Tools",
-              "Web3 / Crypto Literacy",
-              "QA & Attention to Detail"
-            ],
-            "reason": "Cocok dengan 5 klaster skill lo: Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools, Web3 / Crypto Literacy."
-          },
-          "barrierRealism": {
-            "score": 15,
-            "max": 20,
-            "level": "Entry / Mid-Friendly",
-            "reason": "Tidak terlihat syarat pengalaman berat; realistis untuk dilamar."
-          },
-          "remoteAndAsync": {
-            "score": 7,
-            "max": 15,
-            "region": "Bengaluru, Karnataka",
-            "reason": "Lokasi Bengaluru, Karnataka — perlu cek fleksibilitas remote. Ramah komunikasi tertulis/async (chat, tiket, Slack/Discord)."
-          },
-          "salarySignal": {
-            "score": 10,
-            "max": 10,
-            "type": "Verified Web3 Company (Monthly)",
-            "reason": "Langsung dari career portal resmi MoonPay — gaji bulanan resmi & aman dari scam."
           }
         }
       }
