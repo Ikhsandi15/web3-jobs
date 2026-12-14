@@ -299,9 +299,14 @@ export function generateTailoredCvHtml(profile, options = {}) {
       margin-bottom: 2px;
     }
     @media print {
+      @page {
+        margin: 7mm 10mm;
+      }
       body {
         background: #ffffff;
         padding: 0;
+        font-size: 8.4pt;
+        line-height: 1.24;
       }
       .no-print {
         display: none !important;
@@ -313,6 +318,21 @@ export function generateTailoredCvHtml(profile, options = {}) {
         padding: 0;
         box-shadow: none;
       }
+      header {
+        padding-bottom: 4px;
+        margin-bottom: 6px;
+      }
+      h1 { font-size: 16pt; margin-bottom: 1px; }
+      .headline { font-size: 9.2pt; margin-bottom: 2px; }
+      .meta { font-size: 7.9pt; }
+      section { margin-bottom: 5.5px; }
+      h2 { font-size: 8.8pt; margin-bottom: 3px; padding-bottom: 1.5px; }
+      .skill-row { font-size: 8.2pt; margin-bottom: 1.8px; }
+      .exp-item { margin-bottom: 4.5px; }
+      .exp-period { font-size: 7.9pt; }
+      ul { margin-top: 1.5px; padding-left: 14px; }
+      li { font-size: 8.2pt; margin-bottom: 1.2px; }
+      .edu-row { font-size: 8.2pt; margin-bottom: 1.5px; }
     }
   </style>
 </head>
