@@ -170,7 +170,7 @@ export function generateTailoredCvHtml(profile, options = {}) {
   <style>
     @page {
       size: A4;
-      margin: 12mm 14mm;
+      margin: 9mm 12mm;
     }
     * { box-sizing: border-box; }
     body {
@@ -179,8 +179,8 @@ export function generateTailoredCvHtml(profile, options = {}) {
       background: #e5e7eb;
       color: #111827;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 10pt;
-      line-height: 1.38;
+      font-size: 9.2pt;
+      line-height: 1.32;
     }
     .tailor-bar {
       max-width: 210mm;
@@ -217,60 +217,60 @@ export function generateTailoredCvHtml(profile, options = {}) {
       min-height: 297mm;
       margin: 0 auto;
       background: #ffffff;
-      padding: 13mm 15mm;
+      padding: 10mm 13mm;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
     }
     header {
       text-align: center;
       border-bottom: 1.5px solid #111827;
-      padding-bottom: 8px;
-      margin-bottom: 10px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
     }
     h1 {
-      margin: 0 0 3px 0;
-      font-size: 19pt;
+      margin: 0 0 2px 0;
+      font-size: 17.5pt;
       letter-spacing: 0.04em;
       color: #0f172a;
     }
     .headline {
-      font-size: 10.5pt;
+      font-size: 10pt;
       font-weight: 600;
       color: #1f2937;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
     .meta {
-      font-size: 8.8pt;
+      font-size: 8.4pt;
       color: #374151;
     }
     section {
-      margin-bottom: 10px;
+      margin-bottom: 7.5px;
     }
     h2 {
-      font-size: 10pt;
+      font-size: 9.4pt;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: #0f172a;
       border-bottom: 1px solid #cbd5e1;
       padding-bottom: 2px;
-      margin: 0 0 6px 0;
+      margin: 0 0 4.5px 0;
     }
     p.summary {
       margin: 0;
       text-align: justify;
     }
     .skill-row {
-      margin-bottom: 3.5px;
-      font-size: 9.4pt;
+      margin-bottom: 2.5px;
+      font-size: 8.9pt;
     }
     .exp-item {
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
     .exp-header, .edu-row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       gap: 8px;
-      margin-bottom: 2px;
+      margin-bottom: 1.5px;
     }
     .exp-role {
       font-weight: 700;
@@ -281,22 +281,22 @@ export function generateTailoredCvHtml(profile, options = {}) {
       font-weight: 500;
     }
     .exp-period {
-      font-size: 8.8pt;
+      font-size: 8.4pt;
       color: #4b5563;
       white-space: nowrap;
       font-weight: 600;
     }
     ul {
-      margin: 3px 0 0 0;
-      padding-left: 16px;
+      margin: 2px 0 0 0;
+      padding-left: 15px;
     }
     li {
-      margin-bottom: 2.5px;
-      font-size: 9.4pt;
+      margin-bottom: 2px;
+      font-size: 8.9pt;
     }
     .edu-row {
-      font-size: 9.4pt;
-      margin-bottom: 3px;
+      font-size: 8.9pt;
+      margin-bottom: 2px;
     }
     @media print {
       body {
