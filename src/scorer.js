@@ -24,7 +24,15 @@ const SENIOR_BARRIER_PATTERNS = [
 ];
 
 const NON_MONTHLY_EXCLUDE_PATTERNS = [
-  /\b(unpaid|volunteer|commission[- ]only|bounty[- ]only|no salary|equity[- ]only)\b/i
+  /\b(unpaid|volunteer|commission[- ]only|bounty[- ]only|no salary|equity[- ]only)\b/i,
+  /\b(full training provide|hillside assets limited)\b/i
+];
+
+const HIDDEN_MISMATCH_DESC_PATTERNS = [
+  /\b(company vehicle|vehicle insurance policy|travel between job sites|operate a company vehicle)\b/i,
+  /\b(cayman islands|grand cayman)\b/i,
+  /\b(term sheet drafting|investment memos|source potential investments|venture capital|deal negotiation)\b/i,
+  /\b(oracle primavera|construction management|capital expenditure|capex procurement)\b/i
 ];
 
 // Explicit non-technical target role tiers
@@ -132,7 +140,13 @@ export function scoreJob(job, profile = {}) {
 
   for (const p of NON_MONTHLY_EXCLUDE_PATTERNS) {
     if (p.test(fullText)) {
-      return { excluded: true, excludeReason: 'Unpaid / Commission-only / Bounty', score: 0, tier: 'excluded' };
+      return { excluded: true, excludeReason: 'Unpaid / Commission-only / Low-trust listing', score: 0, tier: 'excluded' };
+    }
+  }
+
+  for (const p of HIDDEN_MISMATCH_DESC_PATTERNS) {
+    if (p.test(desc)) {
+      return { excluded: true, excludeReason: 'Hidden US-site travel / VC investment / non-admin requirement', score: 0, tier: 'excluded' };
     }
   }
 

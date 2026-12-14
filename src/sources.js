@@ -193,7 +193,7 @@ async function fetchLeverBoard({ slug, company }) {
 
 async function fetchCryptocurrencyJobsRss() {
   const xml = await fetchText('https://cryptocurrencyjobs.co/index.xml', 10000);
-  const items = [];
+  const rawItems = [];
   const itemRegex = /<item>([\s\S]*?)<\/item>/gi;
   let match;
   while ((match = itemRegex.exec(xml)) !== null) {
@@ -209,7 +209,6 @@ async function fetchCryptocurrencyJobsRss() {
     const desc = stripHtml(getTag('description'));
     if (!rawTitle || !link) continue;
 
-    // Usually formatted "Role Title at Company Name"
     let title = rawTitle;
     let company = 'Web3 Company';
     const atIdx = rawTitle.lastIndexOf(' at ');
@@ -217,24 +216,53 @@ async function fetchCryptocurrencyJobsRss() {
       title = rawTitle.slice(0, atIdx).trim();
       company = rawTitle.slice(atIdx + 4).trim();
     }
+    rawItems.push({ rawTitle, title, company, link, pubDate, desc });
+  }
 
-    items.push({
-      id: makeId('ccj', link),
-      title,
-      company,
-      location: /remote/i.test(`${rawTitle} ${desc}`) ? 'Remote (Global)' : 'Remote / Check Listing',
-      isRemote: true,
+  // Enrich non-tech candidates by fetching the full HTML listing page so hidden geo-locks & full requirements are caught
+  const candidates = rawItems.filter((it) => quickTitlePreFilter(it.title).pass).slice(0, 20);
+  const enriched = await mapWithConcurrency(candidates, 4, async (it) => {
+    let fullDesc = it.desc;
+    let location = /remote|anywhere/i.test(`${it.rawTitle} ${it.desc}`) ? 'Remote (Global)' : 'Check Listing';
+    let salary = '';
+
+    try {
+      const html = await fetchText(it.link, 9000);
+      const plain = stripHtml(html);
+      if (plain.length > fullDesc.length) {
+        fullDesc = plain.slice(0, 6000);
+      }
+      // Check explicit non-remote location clues from HTML
+      const basedMatch = plain.match(/can be based in ([^.\n]{3,80})/i) || plain.match(/based in ([^.\n]{3,60})/i);
+      if (basedMatch && !/remote|anywhere|global/i.test(basedMatch[1])) {
+        location = basedMatch[1].trim();
+      } else if (/hire from any geographical location|work remotely from anywhere|100% remote with no geographical restrictions/i.test(plain)) {
+        location = 'Worldwide Remote';
+      }
+      const salMatch = plain.match(/(\$[\d,]+(?:\s*[-–]\s*\$?[\d,]+)?(?:\s*USD)?(?:\s*\/\s*(?:yr|year|mo|month))?)/i);
+      if (salMatch) salary = salMatch[1];
+    } catch {
+      // Fallback to RSS summary if detail page fetch fails
+    }
+
+    return {
+      id: makeId('ccj', it.link),
+      title: it.title,
+      company: it.company,
+      location,
+      isRemote: /remote|anywhere|worldwide|global/i.test(location),
       department: 'Web3',
       employmentType: 'Full-Time',
-      salary: '',
-      description: desc.slice(0, 4000),
-      applyUrl: link,
-      postedAt: pubDate ? new Date(pubDate).toISOString() : null,
+      salary,
+      description: fullDesc.slice(0, 5000),
+      applyUrl: it.link,
+      postedAt: it.pubDate ? new Date(it.pubDate).toISOString() : null,
       source: 'CryptocurrencyJobs.co',
       sourceType: 'web3_board'
-    });
-  }
-  return { fetched: items.length, jobs: items };
+    };
+  });
+
+  return { fetched: rawItems.length, jobs: enriched };
 }
 
 async function fetchRemoteOk() {
