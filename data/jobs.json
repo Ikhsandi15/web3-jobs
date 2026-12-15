@@ -1,299 +1,299 @@
 {
-  "lastScannedAt": "2026-12-14T18:04:52.884Z",
+  "lastScannedAt": "2026-12-15T19:58:57.263Z",
   "stats": {
-    "totalFetched": 1667,
+    "totalFetched": 1605,
     "nonTechCandidates": 4,
     "highMatch": 2,
     "stretch": 2,
-    "sourcesOk": 41,
+    "sourcesOk": 38,
     "sourcesTotal": 41
   },
   "sourceResults": [
     {
       "name": "Greenhouse:OKX",
       "ok": true,
-      "fetched": 408,
-      "ms": 2995,
+      "fetched": 401,
+      "ms": 744,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
-      "fetched": 167,
-      "ms": 3432,
+      "fetched": 168,
+      "ms": 677,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
-      "fetched": 246,
-      "ms": 3148,
+      "fetched": 228,
+      "ms": 844,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
       "fetched": 98,
-      "ms": 1160,
+      "ms": 307,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
-      "fetched": 50,
-      "ms": 647,
+      "fetched": 51,
+      "ms": 245,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
-      "fetched": 41,
-      "ms": 641,
+      "fetched": 40,
+      "ms": 243,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
-      "fetched": 10,
-      "ms": 1050,
+      "fetched": 9,
+      "ms": 116,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 704,
+      "ms": 120,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 618,
+      "ms": 103,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
-      "ok": true,
-      "fetched": 2,
-      "ms": 548,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "ms": 43,
+      "error": "HTTP 404"
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
       "fetched": 26,
-      "ms": 7794,
+      "ms": 195,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
       "fetched": 9,
-      "ms": 451,
+      "ms": 195,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
       "fetched": 3,
-      "ms": 226,
+      "ms": 58,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
-      "fetched": 28,
-      "ms": 101,
+      "fetched": 26,
+      "ms": 60,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
       "fetched": 18,
-      "ms": 28,
+      "ms": 20,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
-      "fetched": 15,
-      "ms": 69,
+      "fetched": 13,
+      "ms": 110,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 27,
+      "ms": 32,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 41,
+      "ms": 110,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
-      "fetched": 10,
-      "ms": 39,
+      "fetched": 12,
+      "ms": 150,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 23,
+      "ms": 20,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 23,
+      "ms": 26,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 19,
+      "ms": 103,
       "error": null
     },
     {
       "name": "Ashby:Paradigm",
       "ok": true,
-      "fetched": 4,
-      "ms": 20,
+      "fetched": 5,
+      "ms": 14,
       "error": null
     },
     {
       "name": "Ashby:Kalshi",
       "ok": true,
       "fetched": 44,
-      "ms": 292,
+      "ms": 24,
       "error": null
     },
     {
       "name": "Ashby:Sardine",
       "ok": true,
       "fetched": 33,
-      "ms": 34,
+      "ms": 51,
       "error": null
     },
     {
       "name": "Ashby:Paxos",
       "ok": true,
-      "fetched": 24,
-      "ms": 47,
+      "fetched": 25,
+      "ms": 24,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 20,
+      "ms": 23,
       "error": null
     },
     {
       "name": "Ashby:Circle",
       "ok": true,
       "fetched": 4,
-      "ms": 22,
+      "ms": 14,
       "error": null
     },
     {
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 22,
+      "ms": 18,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 19,
+      "ms": 15,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 878,
+      "ms": 97,
       "error": null
     },
     {
       "name": "Lever:CertiK",
-      "ok": true,
-      "fetched": 28,
-      "ms": 1995,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "ms": 10000,
+      "error": "This operation was aborted"
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 8,
-      "ms": 3784,
+      "ms": 127,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 1230,
+      "ms": 177,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
-      "fetched": 22,
-      "ms": 459,
+      "fetched": 23,
+      "ms": 199,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
-      "ok": true,
-      "fetched": 8,
-      "ms": 932,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "ms": 10000,
+      "error": "This operation was aborted"
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
       "fetched": 3,
-      "ms": 520,
+      "ms": 33,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 355,
+      "ms": 263,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
       "fetched": 47,
-      "ms": 519,
+      "ms": 422,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
       "fetched": 100,
-      "ms": 2554,
+      "ms": 763,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 187,
+      "ms": 134,
       "error": null
     }
   ],
