@@ -1,7 +1,7 @@
 {
-  "lastScannedAt": "2026-12-17T06:51:39.507Z",
+  "lastScannedAt": "2026-12-17T08:47:57.740Z",
   "stats": {
-    "totalFetched": 1644,
+    "totalFetched": 1643,
     "nonTechCandidates": 4,
     "highMatch": 2,
     "stretch": 2,
@@ -12,169 +12,169 @@
     {
       "name": "Greenhouse:OKX",
       "ok": true,
-      "fetched": 411,
-      "ms": 743,
+      "fetched": 410,
+      "ms": 692,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
       "fetched": 169,
-      "ms": 657,
+      "ms": 530,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
       "fetched": 225,
-      "ms": 542,
+      "ms": 541,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
       "fetched": 98,
-      "ms": 261,
+      "ms": 275,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
       "fetched": 50,
-      "ms": 214,
+      "ms": 189,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
       "fetched": 39,
-      "ms": 195,
+      "ms": 175,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
       "fetched": 9,
-      "ms": 79,
+      "ms": 80,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 235,
+      "ms": 75,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 77,
+      "ms": 78,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
       "ok": false,
       "fetched": 0,
-      "ms": 38,
+      "ms": 37,
       "error": "HTTP 404"
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
       "fetched": 26,
-      "ms": 153,
+      "ms": 154,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
       "fetched": 9,
-      "ms": 121,
+      "ms": 75,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
       "fetched": 3,
-      "ms": 99,
+      "ms": 38,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
       "fetched": 26,
-      "ms": 44,
+      "ms": 42,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
       "fetched": 17,
-      "ms": 38,
+      "ms": 118,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
       "fetched": 13,
-      "ms": 94,
+      "ms": 101,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 17,
+      "ms": 36,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 20,
+      "ms": 107,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
       "fetched": 12,
-      "ms": 104,
+      "ms": 19,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 29,
+      "ms": 104,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 125,
+      "ms": 105,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 15,
+      "ms": 29,
       "error": null
     },
     {
       "name": "Ashby:Paradigm",
       "ok": true,
       "fetched": 5,
-      "ms": 13,
+      "ms": 30,
       "error": null
     },
     {
       "name": "Ashby:Kalshi",
       "ok": true,
       "fetched": 43,
-      "ms": 21,
+      "ms": 25,
       "error": null
     },
     {
@@ -188,112 +188,112 @@
       "name": "Ashby:Paxos",
       "ok": true,
       "fetched": 25,
-      "ms": 127,
+      "ms": 150,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 14,
+      "ms": 15,
       "error": null
     },
     {
       "name": "Ashby:Circle",
       "ok": true,
       "fetched": 4,
-      "ms": 158,
+      "ms": 16,
       "error": null
     },
     {
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 94,
+      "ms": 14,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 173,
+      "ms": 33,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 6815,
+      "ms": 30,
       "error": null
     },
     {
       "name": "Lever:CertiK",
       "ok": true,
       "fetched": 28,
-      "ms": 37,
+      "ms": 896,
       "error": null
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 9,
-      "ms": 34,
+      "ms": 852,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 105,
+      "ms": 27,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
       "fetched": 23,
-      "ms": 122,
+      "ms": 34,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
       "ok": true,
       "fetched": 8,
-      "ms": 750,
+      "ms": 1418,
       "error": null
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
       "fetched": 0,
-      "ms": 30,
+      "ms": 31,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 767,
+      "ms": 213,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
       "fetched": 47,
-      "ms": 1004,
+      "ms": 752,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
       "fetched": 100,
-      "ms": 688,
+      "ms": 733,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 636,
+      "ms": 539,
       "error": null
     }
   ],
