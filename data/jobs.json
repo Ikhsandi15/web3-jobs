@@ -1,7 +1,7 @@
 {
-  "lastScannedAt": "2026-12-16T12:02:47.857Z",
+  "lastScannedAt": "2026-12-17T06:51:39.507Z",
   "stats": {
-    "totalFetched": 1641,
+    "totalFetched": 1644,
     "nonTechCandidates": 4,
     "highMatch": 2,
     "stretch": 2,
@@ -12,155 +12,155 @@
     {
       "name": "Greenhouse:OKX",
       "ok": true,
-      "fetched": 403,
-      "ms": 646,
+      "fetched": 411,
+      "ms": 743,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
-      "fetched": 170,
-      "ms": 723,
+      "fetched": 169,
+      "ms": 657,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
       "fetched": 225,
-      "ms": 586,
+      "ms": 542,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
       "fetched": 98,
-      "ms": 265,
+      "ms": 261,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
-      "fetched": 51,
-      "ms": 189,
+      "fetched": 50,
+      "ms": 214,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
       "fetched": 39,
-      "ms": 224,
+      "ms": 195,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
       "fetched": 9,
-      "ms": 103,
+      "ms": 79,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 96,
+      "ms": 235,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 96,
+      "ms": 77,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
       "ok": false,
       "fetched": 0,
-      "ms": 46,
+      "ms": 38,
       "error": "HTTP 404"
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
       "fetched": 26,
-      "ms": 164,
+      "ms": 153,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
-      "fetched": 7,
-      "ms": 106,
+      "fetched": 9,
+      "ms": 121,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
       "fetched": 3,
-      "ms": 45,
+      "ms": 99,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
       "fetched": 26,
-      "ms": 89,
+      "ms": 44,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
       "fetched": 17,
-      "ms": 55,
+      "ms": 38,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
-      "fetched": 14,
-      "ms": 107,
+      "fetched": 13,
+      "ms": 94,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 25,
+      "ms": 17,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 26,
+      "ms": 20,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
       "fetched": 12,
-      "ms": 17,
+      "ms": 104,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 14,
+      "ms": 29,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 16,
+      "ms": 125,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 12,
+      "ms": 15,
       "error": null
     },
     {
@@ -173,7 +173,7 @@
     {
       "name": "Ashby:Kalshi",
       "ok": true,
-      "fetched": 44,
+      "fetched": 43,
       "ms": 21,
       "error": null
     },
@@ -181,119 +181,119 @@
       "name": "Ashby:Sardine",
       "ok": true,
       "fetched": 34,
-      "ms": 33,
+      "ms": 22,
       "error": null
     },
     {
       "name": "Ashby:Paxos",
       "ok": true,
       "fetched": 25,
-      "ms": 30,
+      "ms": 127,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 10,
+      "ms": 14,
       "error": null
     },
     {
       "name": "Ashby:Circle",
       "ok": true,
       "fetched": 4,
-      "ms": 19,
+      "ms": 158,
       "error": null
     },
     {
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 19,
+      "ms": 94,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 13,
+      "ms": 173,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 170,
+      "ms": 6815,
       "error": null
     },
     {
       "name": "Lever:CertiK",
       "ok": true,
       "fetched": 28,
-      "ms": 8947,
+      "ms": 37,
       "error": null
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 9,
-      "ms": 151,
+      "ms": 34,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 1399,
+      "ms": 105,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
       "fetched": 23,
-      "ms": 201,
+      "ms": 122,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
       "ok": true,
       "fetched": 8,
-      "ms": 101,
+      "ms": 750,
       "error": null
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
-      "fetched": 3,
-      "ms": 1648,
+      "fetched": 0,
+      "ms": 30,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 194,
+      "ms": 767,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
       "fetched": 47,
-      "ms": 307,
+      "ms": 1004,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
       "fetched": 100,
-      "ms": 957,
+      "ms": 688,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 101,
+      "ms": 636,
       "error": null
     }
   ],
@@ -307,7 +307,7 @@
       "department": "IT & Security",
       "employmentType": "Full-Time",
       "salary": "",
-      "description": "<div class=\"content-intro\"><h3><strong>About us</strong></h3> <p>OpenZeppelin is the security standard onchain finance is built on. Founded in 2015, our mission is to accelerate the world's transition to an open financial system, built on open standards and secured by rigorous research.</p> <p>Our open-source Contract Libraries have facilitated over $35 trillion in onchain value and are used by 10 of the top 10 tokenized money market funds and 9 of the top 10 stablecoins by market cap.</p> <p>We combine AI-native security tooling with deep research and a decade of audit expertise to support leading institutions and crypto-native teams shaping the next generation of digital assets like DTCC, Fidelity, Coinbase, Uniswap, Aave, the Ethereum Foundation, and many more across the full secure development lifecycle.</p> <p><span style=\"font-weight: 400, style=;\"><strong>Please note:</strong> Always refer to OpenZeppelin's official job page for the most accurate information about our open roles, as we have seen multiple third party job sites posting inaccurate information.</span></p></div><h3><strong>The IT &amp; Security Team<br></strong></h3> <p>OpenZeppelin is a leader in blockchain security, providing cutting-edge security audits and services to top Web3 organizations. Our Security and IT team plays a critical role in safeguarding our infrastructure, ensuring compliance, and enabling our distributed team with secure and efficient IT solutions.</p> <h3><strong>What you'll be doing</strong></h3> <p><strong>Security &amp; Compliance Support:</strong></p> <ul> <li>Assist in managing security tools, including endpoint security (e.g., MDM solutions like Jamf or Intune).</li> <li>Support implementation of security policies and procedures.</li> <li>Help with internal security audits and compliance documentation.</li> <li>Monitor system access and assist in enforcing security controls.</li> <li>Participate in incident response activities and learn best practices for handling security incidents.</li> </ul> <p><strong>IT Operations &amp; Support:</strong></p> <ul> <li>Help with onboarding and offboarding processes, including provisioning accounts and setting up workstations.</li> <li>Provide technical support for remote employees, troubleshooting basic IT and security issues.</li> <li>Maintain IT assets and document configurations.</li> <li>Assist with integrations, automations, and basic scripting tasks where applicable.</li> </ul> <p><strong>Growth &amp; Learning Opportunities:</strong></p> <ul> <li>Work closely with senior engineers to gain hands-on experience in IT security and compliance.</li> <li>Receive mentorship and training in security best practices, cloud security, and compliance frameworks.</li> <li>Contribute to internal security awareness initiatives.</li> </ul> <h3><strong>You have</strong></h3> <ul> <li>1-3 years of experience in IT or security-related roles (help desk, IT support, sysadmin, security analyst, etc.).</li> <li>1-2 years of experience with AWS or GCP.&nbsp;</li> <li>Basic knowledge of cloud platforms (AWS, Google Workspace) and security tools.</li> <li>Basic knowledge on security and configuration controls of AI tools ( claude/claude code, chatgpt/codex etc..)</li> <li>Some experience with IT administration, endpoint security, or identity/access management.</li> <li>Understanding of security best practices and a willingness to learn more about SOC 2, ISO 27001, and compliance frameworks.</li> <li>Good problem-solving skills and the ability to work in a remote-first team.</li> <li>Strong written and verbal communication skills.</li> </ul> <h3><strong>Nice to have</strong></h3> <ul> <li>Hands-on experience with MDM solutions (e.g., Jamf, Intune or others).</li> <li>Understanding of networking fundamentals (firewalls, VPNs, DNS).</li> <li>Certifications such as CompTIA Security+, Google IT Support, or AWS Cloud Practitioner.</li> <li>Exposure to security tools such as SIEM, EDR, or vulnerability scanners.</li> <li>Passion for cybersecurity and an eagerness to grow into a more senior role.</li> </ul> <h3><strong>Logistics:</strong></h3> <p><span style=\"font-weight: 400;\">Our interview process takes place on Google Meet and tends to consist of the following stages:</span></p> <ul> <li><span style=\"font-weight: 400;\">Recruiter Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Hiring Manager Interview (60 minutes)</span></li> <li><span style=\"font-weight: 400;\">Team Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Leadership Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Paid work trial (up to 20 hours of paid work)</span></li> <li><span style=\"font-weight: 400;\">Reference checks</span></li> </ul><div class=\"content-conclusion\"><section class=\"j-content\"> <div class=\"container\"> <h3 class=\"requirements\"><strong>Benefits</strong></h3> <ul> <li><span style=\"font-weight: 400; font-family: helvetica, arial, sans-serif;\">Meet your teammat",
+      "description": "<div class=\"content-intro\"><h3><strong>About us</strong></h3> <p>OpenZeppelin is the security standard onchain finance is built on. Founded in 2015, our mission is to accelerate the world's transition to an open financial system, built on open standards and secured by rigorous research.</p> <p>Our open-source Contract Libraries have facilitated over $35 trillion in onchain value and are used by 10 of the top 10 tokenized money market funds and 9 of the top 10 stablecoins by market cap.</p> <p>We combine AI-native security tooling with deep research and a decade of audit expertise to support leading institutions and crypto-native teams shaping the next generation of digital assets like DTCC, Fidelity, Coinbase, Uniswap, Aave, the Ethereum Foundation, and many more across the full secure development lifecycle.</p> <p><span style=\"font-weight: 400, style=;\"><strong>Please note:</strong> Always refer to OpenZeppelin's official job page for the most accurate information about our open roles, as we have seen multiple third party job sites posting inaccurate information.</span></p></div><h3><strong>The IT &amp; Security Team<br></strong></h3> <p>OpenZeppelin is a leader in blockchain security, providing cutting-edge security audits and services to top Web3 organizations. Our Security and IT team plays a critical role in safeguarding our infrastructure, ensuring compliance, and enabling our distributed team with secure and efficient IT solutions.</p> <h3><strong>What you'll be doing</strong></h3> <p><strong>Security &amp; Compliance Support:</strong></p> <ul> <li>Assist in managing security tools, including endpoint security (e.g., MDM solutions like Jamf or Intune).</li> <li>Support implementation of security policies and procedures.</li> <li>Help with internal security audits and compliance documentation.</li> <li>Monitor system access and assist in enforcing security controls.</li> <li>Participate in incident response activities and learn best practices for handling security incidents.</li> </ul> <p><strong>IT Operations &amp; Support:</strong></p> <ul> <li>Help with onboarding and offboarding processes, including provisioning accounts and setting up workstations.</li> <li>Provide technical support for remote employees, troubleshooting basic IT and security issues.</li> <li>Maintain IT assets and document configurations.</li> <li>Assist with integrations, automations, and basic scripting tasks where applicable.</li> </ul> <p><strong>Growth &amp; Learning Opportunities:</strong></p> <ul> <li>Work closely with senior engineers to gain hands-on experience in IT security and compliance.</li> <li>Receive mentorship and training in security best practices, cloud security, and compliance frameworks.</li> <li>Contribute to internal security awareness initiatives.</li> </ul> <h3><strong>You have</strong></h3> <ul> <li>1-3 years of experience in IT or security-related roles (help desk, IT support, sysadmin, security analyst, etc.).</li> <li>1-2 years of experience with AWS or GCP.&nbsp;</li> <li>Basic knowledge of cloud platforms (AWS, Google Workspace) and security tools.</li> <li>Basic knowledge on security and configuration controls of AI tools ( claude/claude code, chatgpt/codex etc..)</li> <li>Some experience with IT administration, endpoint security, or identity/access management.</li> <li>Understanding of security best practices and a willingness to learn more about SOC 2, ISO 27001, and compliance frameworks.</li> <li>Good problem-solving skills and the ability to work in a remote-first team.</li> <li>Strong written and verbal communication skills.</li> </ul> <h3><strong>Nice to have</strong></h3> <ul> <li>Hands-on experience with MDM solutions (e.g., Jamf, Intune or others).</li> <li>Understanding of networking fundamentals (firewalls, VPNs, DNS).</li> <li>Certifications such as CompTIA Security+, Google IT Support, or AWS Cloud Practitioner.</li> <li>Exposure to security tools such as SIEM, EDR, or vulnerability scanners.</li> <li>Passion for cybersecurity and an eagerness to grow into a more senior role.</li> </ul> <h3><strong>Logistics:</strong></h3> <p><span style=\"font-weight: 400;\">Our interview process takes place on Google Meet and tends to consist of the following stages:</span></p> <ul> <li><span style=\"font-weight: 400;\">Recruiter Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Hiring Manager Interview (60 minutes)</span></li> <li><span style=\"font-weight: 400;\">Team Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Leadership Interview (30 minutes)</span></li> <li><span style=\"font-weight: 400;\">Paid work trial (up to 20 hours of paid work)</span></li> <li><span style=\"font-weight: 400;\">Reference checks</span></li> </ul><div class=\"content-conclusion\"><section class=\"j-content\"> <div class=\"container\"> <p class=\"job-description\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span style=\"font-weight: 400;\">At&nbsp;</span><strong>OpenZeppelin</stro",
       "applyUrl": "https://openzeppelin.com/careers/opening/?gh_jid=8199598003",
       "postedAt": "2026-11-17T14:41:10-05:00",
       "source": "Greenhouse (OpenZeppelin)",
@@ -441,7 +441,7 @@
       "salary": "",
       "description": "<div class=\"content-intro\"><p><strong>About Us</strong></p> <div data-page-id=\"HladdPLXIoNz4nxkqkCuk4rAs8v\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d\">Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.</div> <div class=\"ace-line ace-line old-record-id-IF06dI0MPoBwYfxbZ4zui13HsoC\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-X5EbdOwvMoYuOmxQBbuueUEDsDd\">Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.</div> <div class=\"ace-line ace-line old-record-id-LtVud2dO7oglqJxxZoOucqjJsPc\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-RMHkdm4bPo66l3xMVO8ui1o8sle\">Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.</div> </div></div><div data-page-id=\"QFCUdzHItoj4Zcx5KYxuqwEws9g\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div data-lark-html-role=\"root\"> <p><strong>About&nbsp;Us</strong></p> <p>&nbsp;</p> <p>Established&nbsp;in&nbsp;2018,&nbsp;Bybit&nbsp;is&nbsp;one&nbsp;of&nbsp;the&nbsp;world's&nbsp;leading&nbsp;cryptocurrency&nbsp;exchanges&nbsp;and&nbsp;digital&nbsp;financial&nbsp;platforms,&nbsp;serving&nbsp;over&nbsp;90&nbsp;million&nbsp;users&nbsp;across&nbsp;more&nbsp;than&nbsp;200&nbsp;countries&nbsp;and&nbsp;regions.&nbsp;Powered&nbsp;by&nbsp;world-class&nbsp;technology&nbsp;and&nbsp;a&nbsp;user-first&nbsp;mindset,&nbsp;Bybit&nbsp;delivers&nbsp;a&nbsp;seamless&nbsp;ecosystem&nbsp;across&nbsp;trading,&nbsp;payments,&nbsp;wealth&nbsp;management,&nbsp;custody,&nbsp;institutional&nbsp;services,&nbsp;and&nbsp;Web3&nbsp;—&nbsp;connecting&nbsp;users&nbsp;to&nbsp;the&nbsp;future&nbsp;of&nbsp;digital&nbsp;finance.</p> <p>&nbsp;</p> <p>Our&nbsp;core&nbsp;values&nbsp;define&nbsp;how&nbsp;we&nbsp;build.&nbsp;We&nbsp;listen,&nbsp;care&nbsp;and&nbsp;improve&nbsp;to&nbsp;create&nbsp;products&nbsp;and&nbsp;experiences&nbsp;that&nbsp;put&nbsp;users&nbsp;first.&nbsp;Backed&nbsp;by&nbsp;a&nbsp;global&nbsp;team&nbsp;of&nbsp;ambitious&nbsp;builders,&nbsp;problem-solvers,&nbsp;and&nbsp;innovators,&nbsp;we&nbsp;foster&nbsp;a&nbsp;high-performance&nbsp;and&nbsp;fast-moving&nbsp;environment&nbsp;where&nbsp;talent&nbsp;is&nbsp;empowered&nbsp;to&nbsp;drive&nbsp;real&nbsp;impact&nbsp;at&nbsp;the&nbsp;global&nbsp;scale.&nbsp;Supported&nbsp;by&nbsp;24/7&nbsp;multilingual&nbsp;customer&nbsp;service&nbsp;and&nbsp;a&nbsp;strong&nbsp;commitment&nbsp;to&nbsp;innovation,&nbsp;we&nbsp;are&nbsp;shaping&nbsp;the&nbsp;future&nbsp;of&nbsp;finance&nbsp;through&nbsp;technology,&nbsp;collaboration,&nbsp;and&nbsp;bold&nbsp;execution.</p> <p>&nbsp;</p> <p>Today,&nbsp;Bybit&nbsp;is&nbsp;recognized&nbsp;as&nbsp;one&nbsp;of&nbsp;the&nbsp;most&nbsp;trusted&nbsp;and&nbsp;transparent&nbsp;platforms&nbsp;in&nbsp;the&nbsp;digital&nbsp;asset&nbsp;industry,&nbsp;continuing&nbsp;to&nbsp;expand&nbsp;its&nbsp;global&nbsp;presence&nbsp;while&nbsp;building&nbsp;the&nbsp;infrastructure&nbsp;for&nbsp;the&nbsp;next&nbsp;generation&nbsp;of&nbsp;financial&nbsp;services.</p> <p>&nbsp;</p> <p><strong>The&nbsp;Role</strong></p> <p>&nbsp;</p> <p>We&nbsp;are&nbsp;seeking&nbsp;a&nbsp;well-connected&nbsp;P2P&nbsp;Business&nbsp;Development&nbsp;Specialist&nbsp;to&nbsp;expand&nbsp;Bybit’s&nbsp;merchant&nbsp;network,&nbsp;strengthen&nbsp;liquidity,&nbsp;and&nbsp;drive&nbsp;local&nbsp;market&nbsp;adoption&nbsp;in&nbsp;Vietnam&nbsp;and&nbsp;Indonesia.</p> <p>&nbsp;</p> <p>Working&nbsp;closely&nbsp;with&nbsp;the&nbsp;regional&nbsp;team,&nbsp;you&nbsp;will&nbsp;identify,&nbsp;onboard,&nbsp;and&nbsp;activate&nbsp;merchants,&nbsp;support&nbsp;community&nbsp;and&nbsp;education&nbsp;initiatives,&nbsp;and&nbsp;develop&nbsp;sustainable&nbsp;liquidity&nbsp;in&nbsp;Vietnamese&nbsp;dong&nbsp;(VND)&nbsp;and&nbsp;Indonesian&nbsp;rupiah&nbsp;(IDR)&nbsp;markets,&nbsp;depending&nbsp;on&nbsp;your&nbsp;market&nbsp;coverage.</p> <p>&nbsp;</p> <p>The&nbsp;ideal&nbsp;candidate&nbsp;brings&nbsp;strong&nbsp;local&nbsp;knowledge&nbsp;and&nbsp;relationships&nbsp;across&nbsp;trading,&nbsp;fi",
       "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5030329101",
-      "postedAt": "2026-12-07T01:55:19-05:00",
+      "postedAt": "2026-12-17T01:36:14-05:00",
       "source": "Greenhouse (Bybit)",
       "sourceType": "company_ats",
       "scoring": {
@@ -504,7 +504,7 @@
       "salary": "",
       "description": "<div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div data-page-id=\"doxusokjWsaOkSCIjzixAfRM3sd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div data-page-id=\"doxusokjWsaOkSCIjzixAfRM3sd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div data-page-id=\"doxusokjWsaOkSCIjzixAfRM3sd\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusaUYeCmu82WSkkm5KDd00db\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"> <div data-page-id=\"AEW3d0Y2noLuIcxROuFubTLpsZd\" data-docx-has-block-data=\"false\"><br> <div data-page-id=\"Kpucdjv7JoAcSZxSf7PuRl5Yscb\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\"> <div data-page-id=\"PNNZdiw4Yo1ZOmx8btbucw8qsLG\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <h2 class=\"heading-2 ace-line old-record-id-ARMWdtKDIowwlyxaSOuuzEqssIf\"><strong>Who We Are</strong></h2> </div> </div> <div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\"> <div data-page-id=\"Kpucdjv7JoAcSZxSf7PuRl5Yscb\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.</div> <div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.</div> <div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">Across our multiple offices globally, we are united by our core principles: <em>We Before Me</em>, <em>Do the Right Thing</em>, and <em>Get Things Done</em>. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.</div> </div> </div> <div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\"> <div data-page-id=\"PNNZdiw4Yo1ZOmx8btbucw8qsLG\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <h2 class=\"heading-2 ace-line old-record-id-PiRwdXFmiomeQDxx0RUuDGJ1sag\"><strong>About the Team&nbsp;</strong></h2> <div data-page-id=\"PUz8dsYgXoBvf0xYlgmuyZIBshe\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxusgSebi39fXJTkq8htr2bIxr\">The Compliance function at OKX is responsible for the overall compliance program and culture of the company. We’re a team of risk-minded problem solvers who advise the business on the company’s regulatory obligations and enterprise risk.</div> </div> <h2 class=\"heading-2 ace-line old-record-id-PiRwdXFmiomeQDxx0RUuDGJ1sag\"><strong>About the Opportunity</strong></h2> <div class=\"ace-line ace-line old-record-id-NQ1gdeOLNoEsm2xDroWukiwGs3g\"> <div data-page-id=\"PUz8dsYgXoBvf0xYlgmuyZIBshe\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-doxus2JQzD8BSasWaKljzWvftZe\">The successful candidate will have prior transaction monitoring/investigations experience in the financial services, FinTech or cryptocurrency industries. You will help support the Special Investigations team, focusing on analyzing blockchain data to identify potential illicit activities, money laundering and terrorist financing, involving cryptocurrencies. The job requires a mix of technical expertise, investigative skills, and knowledge of crypto markets and blockchain technology.</div> </div> </div> <div class=\"ace-line ace-line old-record-id-GEUbd7sWzobkyGxnNNAufQyQsXe\">&nbsp;</div> <h2 class=\"heading-2 ace-line old-record-id-HytwdMMd1o5PQtxqi9QudDSMsWV\"><strong>What You’ll Be Doing</strong><strong> </strong></h2> <div data-page-id=\"PUz8dsYgXoBvf0xYlgmuyZIBshe\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <ul class=\"list-bullet1\"> <li class=\"ace-line ace-line old-record-id-U0CUdj8yGondcyx5peGuw9RPsMg\" data-list=\"bullet\"> <div>Conduct in-depth investigations of complex AML cases, ensuring thorough analysis and adherence to regulatory requirements, through investigation of blockchain transactions to track and identify suspicious or illicit activities such as money laundering, and other",
       "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8012599003",
-      "postedAt": "2026-10-05T00:55:28-04:00",
+      "postedAt": "2026-12-16T09:16:38-05:00",
       "source": "Greenhouse (OKX)",
       "sourceType": "company_ats",
       "scoring": {
