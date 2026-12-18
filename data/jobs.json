@@ -1,10 +1,10 @@
 {
-  "lastScannedAt": "2026-12-17T08:47:57.740Z",
+  "lastScannedAt": "2026-12-18T06:10:48.994Z",
   "stats": {
-    "totalFetched": 1643,
-    "nonTechCandidates": 4,
+    "totalFetched": 1645,
+    "nonTechCandidates": 3,
     "highMatch": 2,
-    "stretch": 2,
+    "stretch": 1,
     "sourcesOk": 40,
     "sourcesTotal": 41
   },
@@ -12,190 +12,190 @@
     {
       "name": "Greenhouse:OKX",
       "ok": true,
-      "fetched": 410,
-      "ms": 692,
+      "fetched": 412,
+      "ms": 648,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
-      "fetched": 169,
-      "ms": 530,
+      "fetched": 168,
+      "ms": 729,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
-      "fetched": 225,
-      "ms": 541,
+      "fetched": 223,
+      "ms": 832,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
-      "fetched": 98,
-      "ms": 275,
+      "fetched": 99,
+      "ms": 540,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
       "fetched": 50,
-      "ms": 189,
+      "ms": 550,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
       "fetched": 39,
-      "ms": 175,
+      "ms": 318,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
-      "fetched": 9,
-      "ms": 80,
+      "fetched": 10,
+      "ms": 61,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 75,
+      "ms": 96,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 78,
+      "ms": 75,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
       "ok": false,
       "fetched": 0,
-      "ms": 37,
+      "ms": 25,
       "error": "HTTP 404"
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
       "fetched": 26,
-      "ms": 154,
+      "ms": 119,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
       "fetched": 9,
-      "ms": 75,
+      "ms": 69,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
-      "fetched": 3,
-      "ms": 38,
+      "fetched": 4,
+      "ms": 64,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
-      "fetched": 26,
-      "ms": 42,
+      "fetched": 25,
+      "ms": 81,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
       "fetched": 17,
-      "ms": 118,
+      "ms": 76,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
-      "fetched": 13,
-      "ms": 101,
+      "fetched": 14,
+      "ms": 71,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 36,
+      "ms": 61,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 107,
+      "ms": 18,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
       "fetched": 12,
-      "ms": 19,
+      "ms": 35,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
-      "fetched": 7,
-      "ms": 104,
+      "fetched": 6,
+      "ms": 26,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 105,
+      "ms": 25,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 29,
+      "ms": 27,
       "error": null
     },
     {
       "name": "Ashby:Paradigm",
       "ok": true,
       "fetched": 5,
-      "ms": 30,
+      "ms": 17,
       "error": null
     },
     {
       "name": "Ashby:Kalshi",
       "ok": true,
       "fetched": 43,
-      "ms": 25,
+      "ms": 42,
       "error": null
     },
     {
       "name": "Ashby:Sardine",
       "ok": true,
       "fetched": 34,
-      "ms": 22,
+      "ms": 27,
       "error": null
     },
     {
       "name": "Ashby:Paxos",
       "ok": true,
-      "fetched": 25,
-      "ms": 150,
+      "fetched": 26,
+      "ms": 44,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 15,
+      "ms": 20,
       "error": null
     },
     {
@@ -209,91 +209,91 @@
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 14,
+      "ms": 18,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 33,
+      "ms": 16,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 30,
+      "ms": 371,
       "error": null
     },
     {
       "name": "Lever:CertiK",
       "ok": true,
       "fetched": 28,
-      "ms": 896,
+      "ms": 446,
       "error": null
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 9,
-      "ms": 852,
+      "ms": 446,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 27,
+      "ms": 973,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
       "fetched": 23,
-      "ms": 34,
+      "ms": 574,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
       "ok": true,
       "fetched": 8,
-      "ms": 1418,
+      "ms": 368,
       "error": null
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
       "fetched": 0,
-      "ms": 31,
+      "ms": 375,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 213,
+      "ms": 244,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
       "fetched": 47,
-      "ms": 752,
+      "ms": 314,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
       "fetched": 100,
-      "ms": 733,
+      "ms": 513,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 539,
+      "ms": 152,
       "error": null
     }
   ],
@@ -426,69 +426,6 @@
             "max": 10,
             "type": "Full-Time",
             "reason": "Tipe kerja Full-Time/Part-Time bulanan."
-          }
-        }
-      }
-    },
-    {
-      "id": "2a2f0e29b3b05d",
-      "title": "SEA P2P Business Development Specialist",
-      "company": "Bybit",
-      "location": "APAC - Remote",
-      "isRemote": true,
-      "department": "Fiat Team",
-      "employmentType": "Full-Time",
-      "salary": "",
-      "description": "<div class=\"content-intro\"><p><strong>About Us</strong></p> <div data-page-id=\"HladdPLXIoNz4nxkqkCuk4rAs8v\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d\">Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.</div> <div class=\"ace-line ace-line old-record-id-IF06dI0MPoBwYfxbZ4zui13HsoC\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-X5EbdOwvMoYuOmxQBbuueUEDsDd\">Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.</div> <div class=\"ace-line ace-line old-record-id-LtVud2dO7oglqJxxZoOucqjJsPc\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-RMHkdm4bPo66l3xMVO8ui1o8sle\">Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.</div> </div></div><div data-page-id=\"QFCUdzHItoj4Zcx5KYxuqwEws9g\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div data-lark-html-role=\"root\"> <p><strong>About&nbsp;Us</strong></p> <p>&nbsp;</p> <p>Established&nbsp;in&nbsp;2018,&nbsp;Bybit&nbsp;is&nbsp;one&nbsp;of&nbsp;the&nbsp;world's&nbsp;leading&nbsp;cryptocurrency&nbsp;exchanges&nbsp;and&nbsp;digital&nbsp;financial&nbsp;platforms,&nbsp;serving&nbsp;over&nbsp;90&nbsp;million&nbsp;users&nbsp;across&nbsp;more&nbsp;than&nbsp;200&nbsp;countries&nbsp;and&nbsp;regions.&nbsp;Powered&nbsp;by&nbsp;world-class&nbsp;technology&nbsp;and&nbsp;a&nbsp;user-first&nbsp;mindset,&nbsp;Bybit&nbsp;delivers&nbsp;a&nbsp;seamless&nbsp;ecosystem&nbsp;across&nbsp;trading,&nbsp;payments,&nbsp;wealth&nbsp;management,&nbsp;custody,&nbsp;institutional&nbsp;services,&nbsp;and&nbsp;Web3&nbsp;—&nbsp;connecting&nbsp;users&nbsp;to&nbsp;the&nbsp;future&nbsp;of&nbsp;digital&nbsp;finance.</p> <p>&nbsp;</p> <p>Our&nbsp;core&nbsp;values&nbsp;define&nbsp;how&nbsp;we&nbsp;build.&nbsp;We&nbsp;listen,&nbsp;care&nbsp;and&nbsp;improve&nbsp;to&nbsp;create&nbsp;products&nbsp;and&nbsp;experiences&nbsp;that&nbsp;put&nbsp;users&nbsp;first.&nbsp;Backed&nbsp;by&nbsp;a&nbsp;global&nbsp;team&nbsp;of&nbsp;ambitious&nbsp;builders,&nbsp;problem-solvers,&nbsp;and&nbsp;innovators,&nbsp;we&nbsp;foster&nbsp;a&nbsp;high-performance&nbsp;and&nbsp;fast-moving&nbsp;environment&nbsp;where&nbsp;talent&nbsp;is&nbsp;empowered&nbsp;to&nbsp;drive&nbsp;real&nbsp;impact&nbsp;at&nbsp;the&nbsp;global&nbsp;scale.&nbsp;Supported&nbsp;by&nbsp;24/7&nbsp;multilingual&nbsp;customer&nbsp;service&nbsp;and&nbsp;a&nbsp;strong&nbsp;commitment&nbsp;to&nbsp;innovation,&nbsp;we&nbsp;are&nbsp;shaping&nbsp;the&nbsp;future&nbsp;of&nbsp;finance&nbsp;through&nbsp;technology,&nbsp;collaboration,&nbsp;and&nbsp;bold&nbsp;execution.</p> <p>&nbsp;</p> <p>Today,&nbsp;Bybit&nbsp;is&nbsp;recognized&nbsp;as&nbsp;one&nbsp;of&nbsp;the&nbsp;most&nbsp;trusted&nbsp;and&nbsp;transparent&nbsp;platforms&nbsp;in&nbsp;the&nbsp;digital&nbsp;asset&nbsp;industry,&nbsp;continuing&nbsp;to&nbsp;expand&nbsp;its&nbsp;global&nbsp;presence&nbsp;while&nbsp;building&nbsp;the&nbsp;infrastructure&nbsp;for&nbsp;the&nbsp;next&nbsp;generation&nbsp;of&nbsp;financial&nbsp;services.</p> <p>&nbsp;</p> <p><strong>The&nbsp;Role</strong></p> <p>&nbsp;</p> <p>We&nbsp;are&nbsp;seeking&nbsp;a&nbsp;well-connected&nbsp;P2P&nbsp;Business&nbsp;Development&nbsp;Specialist&nbsp;to&nbsp;expand&nbsp;Bybit’s&nbsp;merchant&nbsp;network,&nbsp;strengthen&nbsp;liquidity,&nbsp;and&nbsp;drive&nbsp;local&nbsp;market&nbsp;adoption&nbsp;in&nbsp;Vietnam&nbsp;and&nbsp;Indonesia.</p> <p>&nbsp;</p> <p>Working&nbsp;closely&nbsp;with&nbsp;the&nbsp;regional&nbsp;team,&nbsp;you&nbsp;will&nbsp;identify,&nbsp;onboard,&nbsp;and&nbsp;activate&nbsp;merchants,&nbsp;support&nbsp;community&nbsp;and&nbsp;education&nbsp;initiatives,&nbsp;and&nbsp;develop&nbsp;sustainable&nbsp;liquidity&nbsp;in&nbsp;Vietnamese&nbsp;dong&nbsp;(VND)&nbsp;and&nbsp;Indonesian&nbsp;rupiah&nbsp;(IDR)&nbsp;markets,&nbsp;depending&nbsp;on&nbsp;your&nbsp;market&nbsp;coverage.</p> <p>&nbsp;</p> <p>The&nbsp;ideal&nbsp;candidate&nbsp;brings&nbsp;strong&nbsp;local&nbsp;knowledge&nbsp;and&nbsp;relationships&nbsp;across&nbsp;trading,&nbsp;fi",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5030329101",
-      "postedAt": "2026-12-17T01:36:14-05:00",
-      "source": "Greenhouse (Bybit)",
-      "sourceType": "company_ats",
-      "scoring": {
-        "excluded": false,
-        "score": 70,
-        "tier": "stretch",
-        "techLevel": "pure_non_tech",
-        "needsManualCheck": false,
-        "recommendedCvAngle": "admin_ops",
-        "whyYouFit": [
-          "Lokasi lolos filter ketat: eksplisit Global / Worldwide / APAC / Indonesia Remote.",
-          "Keyword JD cocok dengan skill lo: Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy."
-        ],
-        "breakdown": {
-          "roleFit": {
-            "score": 21,
-            "max": 30,
-            "label": "Non-Tech Coordinator / Specialist",
-            "reason": "Role non-teknikal pendukung operasional."
-          },
-          "skillMatch": {
-            "score": 13,
-            "max": 25,
-            "matchedSkills": [
-              "Support & Troubleshooting",
-              "Async Collaboration Tools",
-              "Web3 / Crypto Literacy"
-            ],
-            "reason": "Keyword cocok dengan 3 klaster skill lo: Support & Troubleshooting, Async Collaboration Tools, Web3 / Crypto Literacy."
-          },
-          "barrierRealism": {
-            "score": 14,
-            "max": 20,
-            "level": "General / Unspecified",
-            "reason": "Tidak menyebut syarat tahun pengalaman berat; tetap cek JD asli."
-          },
-          "remoteAndAsync": {
-            "score": 12,
-            "max": 15,
-            "region": "APAC - Remote",
-            "reason": "Secara eksplisit membuka Global / Worldwide / APAC Remote (terbuka dari UTC+7)."
-          },
-          "salarySignal": {
-            "score": 10,
-            "max": 10,
-            "type": "Direct Company ATS (Monthly)",
-            "reason": "Langsung dari career portal resmi Bybit."
           }
         }
       }
