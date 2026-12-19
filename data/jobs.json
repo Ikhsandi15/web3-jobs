@@ -1,9 +1,9 @@
 {
-  "lastScannedAt": "2026-12-18T06:10:48.994Z",
+  "lastScannedAt": "2026-12-19T05:53:42.598Z",
   "stats": {
-    "totalFetched": 1645,
-    "nonTechCandidates": 3,
-    "highMatch": 2,
+    "totalFetched": 1638,
+    "nonTechCandidates": 4,
+    "highMatch": 3,
     "stretch": 1,
     "sourcesOk": 40,
     "sourcesTotal": 41
@@ -12,288 +12,288 @@
     {
       "name": "Greenhouse:OKX",
       "ok": true,
-      "fetched": 412,
-      "ms": 648,
+      "fetched": 413,
+      "ms": 907,
       "error": null
     },
     {
       "name": "Greenhouse:Bybit",
       "ok": true,
       "fetched": 168,
-      "ms": 729,
+      "ms": 846,
       "error": null
     },
     {
       "name": "Greenhouse:Coinbase",
       "ok": true,
-      "fetched": 223,
-      "ms": 832,
+      "fetched": 221,
+      "ms": 829,
       "error": null
     },
     {
       "name": "Greenhouse:Ripple",
       "ok": true,
       "fetched": 99,
-      "ms": 540,
+      "ms": 382,
       "error": null
     },
     {
       "name": "Greenhouse:BitGo",
       "ok": true,
       "fetched": 50,
-      "ms": 550,
+      "ms": 255,
       "error": null
     },
     {
       "name": "Greenhouse:Fireblocks",
       "ok": true,
-      "fetched": 39,
-      "ms": 318,
+      "fetched": 38,
+      "ms": 243,
       "error": null
     },
     {
       "name": "Greenhouse:Consensys",
       "ok": true,
-      "fetched": 10,
-      "ms": 61,
+      "fetched": 9,
+      "ms": 119,
       "error": null
     },
     {
       "name": "Greenhouse:Aptos Labs",
       "ok": true,
       "fetched": 7,
-      "ms": 96,
+      "ms": 134,
       "error": null
     },
     {
       "name": "Greenhouse:Gemini",
       "ok": true,
       "fetched": 5,
-      "ms": 75,
+      "ms": 106,
       "error": null
     },
     {
       "name": "Greenhouse:LayerZero Labs",
       "ok": false,
       "fetched": 0,
-      "ms": 25,
+      "ms": 52,
       "error": "HTTP 404"
     },
     {
       "name": "Greenhouse:Bitpanda",
       "ok": true,
-      "fetched": 26,
-      "ms": 119,
+      "fetched": 24,
+      "ms": 261,
       "error": null
     },
     {
       "name": "Greenhouse:OpenZeppelin",
       "ok": true,
       "fetched": 9,
-      "ms": 69,
+      "ms": 213,
       "error": null
     },
     {
       "name": "Greenhouse:B2C2",
       "ok": true,
       "fetched": 4,
-      "ms": 64,
+      "ms": 182,
       "error": null
     },
     {
       "name": "Ashby:Polymarket",
       "ok": true,
       "fetched": 25,
-      "ms": 81,
+      "ms": 166,
       "error": null
     },
     {
       "name": "Ashby:Phantom",
       "ok": true,
-      "fetched": 17,
-      "ms": 76,
+      "fetched": 18,
+      "ms": 164,
       "error": null
     },
     {
       "name": "Ashby:Safe",
       "ok": true,
       "fetched": 14,
-      "ms": 71,
+      "ms": 158,
       "error": null
     },
     {
       "name": "Ashby:Alchemy",
       "ok": true,
       "fetched": 14,
-      "ms": 61,
+      "ms": 66,
       "error": null
     },
     {
       "name": "Ashby:Turnkey",
       "ok": true,
       "fetched": 13,
-      "ms": 18,
+      "ms": 55,
       "error": null
     },
     {
       "name": "Ashby:Morpho",
       "ok": true,
       "fetched": 12,
-      "ms": 35,
+      "ms": 59,
       "error": null
     },
     {
       "name": "Ashby:Uniswap Labs",
       "ok": true,
       "fetched": 6,
-      "ms": 26,
+      "ms": 72,
       "error": null
     },
     {
       "name": "Ashby:Helius",
       "ok": true,
       "fetched": 7,
-      "ms": 25,
+      "ms": 77,
       "error": null
     },
     {
       "name": "Ashby:Compound",
       "ok": true,
       "fetched": 4,
-      "ms": 27,
+      "ms": 70,
       "error": null
     },
     {
       "name": "Ashby:Paradigm",
       "ok": true,
-      "fetched": 5,
-      "ms": 17,
+      "fetched": 6,
+      "ms": 48,
       "error": null
     },
     {
       "name": "Ashby:Kalshi",
       "ok": true,
       "fetched": 43,
-      "ms": 42,
+      "ms": 73,
       "error": null
     },
     {
       "name": "Ashby:Sardine",
       "ok": true,
-      "fetched": 34,
-      "ms": 27,
+      "fetched": 33,
+      "ms": 66,
       "error": null
     },
     {
       "name": "Ashby:Paxos",
       "ok": true,
       "fetched": 26,
-      "ms": 44,
+      "ms": 54,
       "error": null
     },
     {
       "name": "Ashby:QuickNode",
       "ok": true,
       "fetched": 3,
-      "ms": 20,
+      "ms": 50,
       "error": null
     },
     {
       "name": "Ashby:Circle",
       "ok": true,
       "fetched": 4,
-      "ms": 16,
+      "ms": 110,
       "error": null
     },
     {
       "name": "Ashby:OpenSea",
       "ok": true,
       "fetched": 2,
-      "ms": 18,
+      "ms": 47,
       "error": null
     },
     {
       "name": "Ashby:Dune",
       "ok": true,
       "fetched": 1,
-      "ms": 16,
+      "ms": 51,
       "error": null
     },
     {
       "name": "Lever:Binance",
       "ok": true,
       "fetched": 4,
-      "ms": 371,
+      "ms": 242,
       "error": null
     },
     {
       "name": "Lever:CertiK",
       "ok": true,
       "fetched": 28,
-      "ms": 446,
+      "ms": 306,
       "error": null
     },
     {
       "name": "Lever:CoinGecko",
       "ok": true,
       "fetched": 9,
-      "ms": 446,
+      "ms": 284,
       "error": null
     },
     {
       "name": "Lever:Gate.io",
       "ok": true,
       "fetched": 24,
-      "ms": 973,
+      "ms": 296,
       "error": null
     },
     {
       "name": "Lever:MoonPay",
       "ok": true,
       "fetched": 23,
-      "ms": 574,
+      "ms": 735,
       "error": null
     },
     {
       "name": "Lever:SwissBorg",
       "ok": true,
       "fetched": 8,
-      "ms": 368,
+      "ms": 242,
       "error": null
     },
     {
       "name": "Lever:Immutable",
       "ok": true,
       "fetched": 0,
-      "ms": 375,
+      "ms": 63,
       "error": null
     },
     {
       "name": "CryptoJobsList RSS",
       "ok": true,
       "fetched": 100,
-      "ms": 244,
+      "ms": 331,
       "error": null
     },
     {
       "name": "CryptocurrencyJobs RSS",
       "ok": true,
-      "fetched": 47,
-      "ms": 314,
+      "fetched": 45,
+      "ms": 448,
       "error": null
     },
     {
       "name": "RemoteOK API",
       "ok": true,
-      "fetched": 100,
-      "ms": 513,
+      "fetched": 99,
+      "ms": 661,
       "error": null
     },
     {
       "name": "Himalayas API",
       "ok": true,
       "fetched": 20,
-      "ms": 152,
+      "ms": 147,
       "error": null
     }
   ],
@@ -420,6 +420,71 @@
             "max": 15,
             "region": "Worldwide Remote",
             "reason": "Secara eksplisit membuka Global / Worldwide / APAC Remote (terbuka dari UTC+7)."
+          },
+          "salarySignal": {
+            "score": 8,
+            "max": 10,
+            "type": "Full-Time",
+            "reason": "Tipe kerja Full-Time/Part-Time bulanan."
+          }
+        }
+      }
+    },
+    {
+      "id": "21e970eb040862",
+      "title": "Revenue Operations Analyst",
+      "company": "Jeeves",
+      "location": "Remote / Check Listing",
+      "isRemote": true,
+      "department": "Web3",
+      "employmentType": "Full-Time",
+      "salary": "",
+      "description": "Tags: Web3 Jobs • Web3 Analyst Jobs • Blockchain Growth Jobs • Web3 Full Time Jobs • Blockchain Web3 Jobs • Cryptocurrency Stablecoin Jobs Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products. We chose hard problems on purpose. We hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career. Jeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others. If you want to rebuild how money moves across borders, come build it with us. This role is focused on Jeeves’s growth programs and emerging revenue channels — including our partnerships channel and new market expansion initiatives — where we need rigorous, scalable analytics to match the pace of growth. You’ll be responsible for the analytical layer that connects our sales activity to revenue outcomes: building the dashboards our leadership relies on, maintaining shared responsibility for the integrity of our performance data, and proactively surfacing the insights that shape how we operate. You’ll work closely with the Head of Revenue Operations and contribute meaningfully to planning and review cycles alongside GTM leadership. The pace here is real. Priorities shift, timelines compress, and the ground moves under your feet — not occasionally, but constantly. We need someone who is energized by that, not worn down. You won’t wait for someone to tell you what to look at. You’ll already know. Key Responsibilities GTM Analytics & Growth Program Insights Build and maintain Tableau dashboards tracking performance across our partnerships channel and new growth initiatives — serving audiences from country leads to executive leadership. Analyze conversion rates, pipeline health, ramp trends, and revenue attainment across programs and segments, surfacing patterns before they become decisions that have already been made. Come with a point of view. When a program is underperforming or a trend shifts, bring an interpretation and a recommendation (not just a chart). Support quarterly and annual GTM business reviews with structured analysis: cohort breakdowns, market-level benchmarks, and forward-looking indicators. Revenue Planning & Target Analysis Contribute to GTM capacity planning and quota-setting cycles — modeling scenarios, building attainment reports, and stress-testing assumptions before plans are finalized. Maintain performance-against-target reporting for growth programs and emerging channels: track attainment, flag outliers early, and ensure data is always reconciled. Support variable compensation analysis for relevant programs — running calculations, auditing for accuracy, and partnering with Finance to ensure payouts are correct and timely. Build and maintain data structures that support reliable rolling forecasts for new and high-growth segments. AI-Driven Operations & Scale Use AI tools, including Claude and other frontier models, as active parts of your workflow: automating repetitive reporting tasks, accelerating data synthesis, and building scalable analytical programs that would otherwise require a much larger team. Identify RevOps processes that can be operationalized or significantly improved through AI, and take ownership of building those solutions, not just flagging the opportunity. Apply AI-assisted analysis to extract insights at scale from large, multi-source datasets: pipeline signals, rep activity, customer behavior, and market trends. Help establish Jeeves’s AI-first approach to RevOps as a model for how the broader GTM team operates. Data Quality & Systems Integration Share responsibility for data quality across our revenue stack (HubSpot CRM, Tableau, and financial systems), conducting audits for accuracy, completeness, and consistency. Connect disparate data sources (CRM, marketing automation, financial tools, and proprietary revenue data) so that reporting on growth programs is unifie",
+      "applyUrl": "https://cryptojobslist.com/jobs/revenue-operations-analyst-bogota-at-jeeves",
+      "postedAt": null,
+      "source": "CryptoJobsList",
+      "sourceType": "web3_board",
+      "scoring": {
+        "excluded": false,
+        "score": 77,
+        "tier": "high",
+        "techLevel": "pure_non_tech",
+        "needsManualCheck": false,
+        "recommendedCvAngle": "data_research",
+        "whyYouFit": [
+          "Keyword JD cocok dengan skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+        ],
+        "breakdown": {
+          "roleFit": {
+            "score": 21,
+            "max": 30,
+            "label": "Non-Tech Coordinator / Specialist",
+            "reason": "Role non-teknikal pendukung operasional."
+          },
+          "skillMatch": {
+            "score": 25,
+            "max": 25,
+            "matchedSkills": [
+              "Sheets/Excel & Data",
+              "Support & Troubleshooting",
+              "Ops & Admin Workflows",
+              "Async Collaboration Tools",
+              "Web3 / Crypto Literacy",
+              "QA & Attention to Detail"
+            ],
+            "reason": "Keyword cocok dengan 6 klaster skill lo: Sheets/Excel & Data, Support & Troubleshooting, Ops & Admin Workflows, Async Collaboration Tools."
+          },
+          "barrierRealism": {
+            "score": 14,
+            "max": 20,
+            "level": "General / Unspecified",
+            "reason": "Tidak menyebut syarat tahun pengalaman berat; tetap cek JD asli."
+          },
+          "remoteAndAsync": {
+            "score": 9,
+            "max": 15,
+            "region": "Remote / Check Listing",
+            "reason": "Terdeteksi Remote (verifikasi timezone & izin kerja di halaman asli)."
           },
           "salarySignal": {
             "score": 8,
